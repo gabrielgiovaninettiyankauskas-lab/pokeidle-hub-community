@@ -6,7 +6,7 @@ Gerenciador desktop gratuito e independente para jogadores de PokeIdle.io. Organ
 
 ## Download
 
-Acesse [Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) para consultar os pacotes publicados. A primeira distribuição está sendo preparada na versão 1.0.8.
+Acesse [Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) para consultar os pacotes publicados. A versão 1.0.8 está publicada como pré-release. [Baixar pacote portátil 1.0.8](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.0.8/PokeIdle_Hub_Community_1.0.8.zip).
 
 ## Instalação — Windows 10/11 (64 bits)
 
@@ -53,7 +53,7 @@ O pacote não possui assinatura digital própria. Caso o navegador ou Windows in
 
 Acompanhe as novas versões em [Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) e relate problemas em [Issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues). Não envie senhas, cookies ou informações pessoais nos relatos.
 
-A versão 1.0.8 não possui atualizador automático. Essa função está planejada.
+A versão 1.0.8 não possui atualizador automático. A versão 1.0.9 está em preparação para homologação no Windows e inclui um canal de atualizações assinadas. A consulta é automática; o download exige confirmação e a ativação ocorre na próxima abertura normal. O canal foi inicializado, mas a nova versão só estará disponível quando seu ZIP aparecer em Releases.
 
 ## Aviso
 

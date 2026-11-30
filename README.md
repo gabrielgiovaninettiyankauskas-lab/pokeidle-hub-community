@@ -1,10 +1,10 @@
-# 🎮 PokeIdle Hub Community
+# 🎮 PokeIdle Hub Community — PokeIdle Multi Account Manager
 
 **Seu farm. Suas contas. Tudo em um só lugar.**
 
-Gerenciador desktop gratuito e independente para jogadores de PokeIdle.io. Organize até quatro contas em uma única janela no Windows.
+**Aplicativo gratuito para jogar PokeIdle.io com até 4 contas e abas no PC (Windows 10/11).** O PokeIdle Hub Community é um gerenciador desktop independente que reúne até quatro sessões do jogo em uma única janela, sem precisar organizar várias janelas do navegador. Acompanhe XP/h, Gold/h, farm, capturas, patrimônio e oportunidades do mercado de Pokémon em um só lugar.
 
-🌎 *Free unofficial PokeIdle desktop companion for Windows.*
+🌎 **English:** Free unofficial PokeIdle.io multi-account manager for Windows. Play PokeIdle with up to four accounts in separate tabs and independent sessions, track farming, XP per hour and gold per hour, explore market opportunities and estimate Pokémon prices. [English overview and installation](#english--pokeidle-multi-account-app-for-windows).
 
 ![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.10-blue?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-blue?style=flat-square)
@@ -30,7 +30,7 @@ Gerenciador desktop gratuito e independente para jogadores de PokeIdle.io. Organ
 
 O aplicativo não executa compras ou vendas automaticamente. Estimativas de mercado não garantem preços de venda.
 
-## 🖥️ Instalação — Windows 10/11 (64 bits)
+## 🖥️ Como baixar e jogar PokeIdle com 4 contas no PC — Windows 10/11 (64 bits)
 
 1. Baixe o ZIP portátil na seção Releases, quando disponível.
 2. Clique com o botão direito no ZIP e selecione **Extrair Tudo**.
@@ -75,6 +75,37 @@ O pacote não possui assinatura digital própria. Caso o navegador ou Windows in
 Acompanhe as novas versões em [Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) e relate problemas em [Issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues). Não envie senhas, cookies ou informações pessoais nos relatos.
 
 A versão 1.0.8 não possui atualizador automático. As versões 1.0.9 e 1.0.10 estão publicadas em pré-release e incluem um canal de atualizações assinadas. A atualização para 1.0.10 deve ser feita manualmente pelo ZIP completo. A consulta é automática; o download exige confirmação e a ativação ocorre na próxima abertura normal. O canal foi inicializado; a entrega de atualizações posteriores ainda precisa ser validada no Windows. A assinatura do canal não substitui a assinatura de código do executável.
+
+## ❓ Perguntas frequentes — PokeIdle com várias contas
+
+**Como abrir 4 abas do PokeIdle.io no PC?**  
+Baixe o Hub, extraia o ZIP e abra o executável. Use C1, C2, C3 e C4 para alternar entre as sessões independentes das suas contas. Utilize apenas contas e recursos permitidos pelas regras do jogo.
+
+**Existe um aplicativo de PokeIdle para Windows?**  
+O PokeIdle Hub Community é uma ferramenta desktop gratuita e não oficial para Windows 10/11 (64 bits). A versão atual é beta / pré-release.
+
+**Posso acompanhar XP/h, Gold/h e o mercado em várias contas?**  
+Sim. O Hub reúne o monitoramento do farm, gráficos e informações financeiras quando os dados estão disponíveis. O radar e o precificador auxiliam na análise do mercado; não compram ou vendem Pokémon automaticamente.
+
+**Preciso instalar Python ou usar quatro navegadores?**  
+Não. O Electron está incluído no pacote portátil; cada conta tem uma sessão independente dentro do Hub.
+
+**O aplicativo é oficial do PokeIdle.io?**  
+Não. É um projeto independente da comunidade, gratuito e sem vínculo com o jogo.
+
+## English — PokeIdle multi-account app for Windows
+
+PokeIdle Hub Community is a free, unofficial desktop companion for players who want to play PokeIdle.io with multiple tabs or accounts on a Windows PC.
+
+- Manage up to four independent game sessions in a single window.
+- Monitor farming, XP/h, gold/h and available statistics.
+- Explore the market radar, purchase history, financial dashboard and Pokémon gem price estimates.
+- Review capture alerts and Depot information.
+- Keep local session data on your computer. No automatic buying or selling.
+
+**Download and install:** Open [GitHub Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases), download the portable Windows x64 ZIP, extract the complete archive and open **PokeIdle Hub Community.exe**. Choose C1–C4 and sign in to your own game accounts. You can also use a single account. Python and administrator privileges are not required.
+
+The current release is a beta / pre-release. Windows compatibility and the update channel are still being validated. The executable does not have its own digital signature; do not bypass security warnings or disable Windows protections. Follow the game's rules and account limits. See the Portuguese installation and security sections above for further details.
 
 ## ℹ️ Aviso
 

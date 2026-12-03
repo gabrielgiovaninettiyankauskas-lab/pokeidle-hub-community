@@ -104,4 +104,3 @@ No 48–72 hour live farm validation was performed. The reported HTTP timing spi
 ---
 
 **Projeto gratuito, independente e não oficial. Marcas e ferramentas de terceiros pertencem aos titulares.**
-

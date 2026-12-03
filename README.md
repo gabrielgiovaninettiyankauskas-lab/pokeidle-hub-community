@@ -1,132 +1,107 @@
 # 🎮 PokeIdle Hub Community — PokeIdle Multi Account Manager
 
-**Seu farm. Suas contas. Tudo em um só lugar.**
+**Seu farm. Suas contas. Tudo em um só lugar.** Aplicativo gratuito e não oficial para Windows 10/11 x64. Reúne até quatro sessões independentes do PokeIdle.io, monitoramento do farm e uma Central Financeira local.
 
-**Aplicativo gratuito para jogar PokeIdle.io com até 4 contas e abas no PC (Windows 10/11).** O PokeIdle Hub Community é um gerenciador desktop independente que reúne até quatro sessões do jogo em uma única janela, sem precisar organizar várias janelas do navegador. Acompanhe XP/h, Gold/h, farm, capturas, patrimônio e oportunidades do mercado de Pokémon em um só lugar.
+🌎 **English:** Free unofficial Windows companion with up to four separate PokeIdle sessions, farming statistics, financial tools and optional market intelligence. [English guide](#english--pokeidle-multi-account-app-for-windows).
 
-🌎 **English:** Free unofficial PokeIdle.io multi-account manager for Windows. Play PokeIdle with up to four accounts in separate tabs and independent sessions, track farming, XP per hour and gold per hour, explore market opportunities and estimate Pokémon prices. [English overview and installation](#english--pokeidle-multi-account-app-for-windows).
-
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.0.11-blue?style=flat-square)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.1.0-blue?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-blue?style=flat-square)
 ![Gratuito](https://img.shields.io/badge/100%25-Gratuito-green?style=flat-square)
+![Radar](https://img.shields.io/badge/Radar%20RMT-Opcional-bluegreen?style=flat-square)
 
-[![Baixar agora — versão 1.0.11](https://img.shields.io/badge/BAIXAR%20AGORA-V1.0.11-success?style=for-the-badge&logo=windows)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.0.11/PokeIdle_Hub_Community_1.0.11.zip)
+[![BAIXAR AGORA — V1.1.0](https://img.shields.io/badge/BAIXAR%20AGORA-V1.1.0-success?style=for-the-badge&logo=windows)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.0/PokeIdle_Hub_Community_1.1.0.zip)
 
-**Versão 1.0.11 — release estável · Windows x64 · publicada em 02/12/2026**
+**Versão 1.1.0 · Windows x64 · Radar e Farm Twitch & Kick desativados por padrão.**
 
-[Download direto](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.0.11/PokeIdle_Hub_Community_1.0.11.zip) · [📝 Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.0.11) · [📦 Todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases)
+[Download direto](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.0/PokeIdle_Hub_Community_1.1.0.zip) · [Notas em português e inglês](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.0) · [Todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases)
 
-## 🚀 Principais recursos
+**SHA-256 do ZIP portátil:** `0066b30d283a69e4fdc37e55b452c26b3e5607f96cd7a831512cae24e3ff47f8`.
 
-- 🎮 Até quatro sessões independentes, com monitoramento de farm em segundo plano.
-- 📊 Gráficos de experiência e ouro, conforme disponibilidade dos dados.
-- 💰 Central financeira, histórico de investimentos e radar de mercado.
-- 💎 Precificador de Pokémon em Gemas integrado.
-- 📦 Alertas de capturas e análise do Depot.
-- 🛡️ Filtro comercial de nota 3,500 e proteção em lote para a Coleção.
-- 🔎 Revisão de evoluções com nota futura desconhecida.
-- 🔄 Canal de atualizações assinadas com Ed25519; atualização 1.0.10 → 1.0.11 testada em ambiente isolado.
-- 🔒 Dados armazenados localmente.
+## 🚀 Recursos
 
-O aplicativo não executa compras ou vendas automaticamente. Estimativas de mercado não garantem preços de venda.
+- 🎮 Até quatro sessões independentes, com monitoramento de XP/h, Gold/h, abates e farm em segundo plano.
+- 💰 Central Financeira com patrimônio por conta, registros, compras RMT, investimento e Calculadora ROI.
+- 🔎 Radar RMT Intelligence opcional: ofertas visíveis no jogo, vendas equivalentes, tendências, liquidez relativa, disponibilidade observada, taxas e ROI conservador. **Desativado por padrão** até homologação com contas reais.
+- 💎 Integração local com componentes MIT do precificador do Brião. Uma ficha completa com seis IVs fornece preço rápido, justo e de espera. Anúncios com apenas IV total recebem estimativa **parcial**, identificada e excluída do ROI.
+- 🔄 Atualizações Ed25519 verificadas e ativadas na próxima abertura normal. Nenhum reinício automático.
+- 🎥 Farm Twitch & Kick opcional: canais adicionados manualmente, player oficial aberto no navegador por clique, comandos para copiar, lembretes iniciais de 11 minutos e metas/recompensas registradas manualmente. Não envia mensagens nem resgata pontos automaticamente.
+- 📦 Alertas de capturas, revisão do Depot, gráficos e integração manual com ChatGPT.
+- 🔒 Perfil e sessões locais. O Hub não executa compras ou vendas automaticamente.
 
-## 🖥️ Como baixar e jogar PokeIdle com 4 contas no PC — Windows 10/11 (64 bits)
+## 📥 Instalação — Windows 10/11 x64
 
-1. Baixe o ZIP portátil na seção Releases, quando disponível.
-2. Clique com o botão direito no ZIP e selecione **Extrair Tudo**.
-3. Mantenha a pasta extraída em um local permanente.
-4. Abra **PokeIdle Hub Community.exe**.
-5. Na primeira abertura, o aplicativo tenta criar um atalho com ícone personalizado na área de trabalho que abre a pasta principal do Hub.
-6. Selecione C1, C2, C3 ou C4 e entre nas suas próprias contas. É possível utilizar apenas uma conta.
+1. Baixe o ZIP da release e confira o SHA-256 publicado acima.
+2. Clique com o botão direito no arquivo e selecione **Extrair Tudo**. Mantenha a pasta extraída em local permanente; não execute dentro do ZIP.
+3. Abra **PokeIdle Hub Community.exe**. O Electron já está incluído; não é necessário Python, PowerShell ou privilégio de administrador.
+4. Entre nas suas próprias contas em C1–C4, conforme as regras do jogo. Uma conta também funciona.
 
-O Electron está incluído. Não é necessário instalar Python, executar BAT ou PowerShell, nem utilizar privilégios de administrador. Internet é necessária para jogar. Se mover a pasta, abra o executável novamente para atualizar o atalho.
+O Hub tenta criar um atalho para a pasta na primeira abertura. Se mover o aplicativo, abra o executável na nova pasta para atualizar o atalho. Internet é necessária para o jogo e para consultar dados públicos quando o Radar estiver ativo.
 
-## 🪟 Atalho na área de trabalho — Windows 11
+## 🆕 Novidades da 1.1.0
 
-Em um teste com a versão 1.0.9, o atalho para o executável foi bloqueado pelo Controle Inteligente de Aplicativos, enquanto um atalho para a pasta abriu normalmente. Se desejar um acesso rápido à pasta, crie um atalho para ela pelo Explorador do Windows. Não execute arquivos bloqueados nem desative as proteções do sistema. A causa do bloqueio ainda está em investigação.
+O Radar opcional combina as ofertas **realmente exibidas** no mercado com vendas concluídas capturadas da tabela do jogo, registros manuais e histórico público do Brião. Dados em Coins e Gemas nunca são tratados como a mesma moeda. A calculadora permite simular Gemas → Pokémon → Coins → Fragmentos/Chave → Gemas com custos e taxas informados pelo usuário. Um ROI entre moedas só aparece quando há vendas equivalentes na moeda de saída e custo da rota informado. O histórico público em Gemas, sozinho, não valida uma revenda em Coins.
 
-### 🆕 Novidades — 1.0.11 (02/12/2026)
+O cálculo do Brião roda em um worker separado, com cache público compartilhado pelas quatro contas. Não há código JavaScript remoto executado. O Radar permanece desligado até você marcar **Central financeira → Configuração de estratégia → Radar RMT Intelligence**. Os avisos são opcionais e configuráveis. Confira sempre a ficha, anúncio e regras atuais antes de negociar.
 
-- Corrige o endereço do Precificador de Pokémon e a navegação para Tendências e Simulador do Brião.
-- Mantém o código do farm, das quatro sessões e do atualizador da 1.0.10 sem alterações.
-- Atualização assinada disponível pelo próprio Hub 1.0.10, com ativação na próxima abertura normal, sem reinício automático.
-- Segundo o relatório da release, 22 testes automatizados passaram; atualização e restauração da 1.0.10 foram testadas em ambiente Electron isolado. O farm com contas reais e o precificador dentro da janela do Hub ainda precisam de validação prática.
-- O Radar RMT Intelligence 1.1.0 continua experimental e não faz parte desta versão.
+A central **Farm Twitch & Kick** fica na barra lateral e também começa desligada. Adicione manualmente URLs oficiais dos canais que você escolheu, acompanhe a live no navegador, configure comando e lembrete por canal, anote pontos e confirme recebimento/ativação de bônus. O Hub não identifica automaticamente canais parceiros, saldo, elegibilidade, lives ou recompensas. A conta beneficiada é determinada pelo sistema de parceria, não por C1. Sem credenciais e permissão oficial, o Hub não faz login OAuth interno, reproduz lives ocultas, envia chat, coleta pontos ou resgata bônus por cliques simulados. Um bônus de 15% de XP por 300 pontos é apenas um exemplo: configure os valores reais do criador.
 
-**SHA-256 do ZIP portátil:** `4f1acb12f09e4e65f5a6c64fa4dafefa1071cc40e567e5b6fb260f5e794e767c`.
+As [notas completas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.0) descrevem correções, desempenho, segurança e limites.
 
-### Histórico — 1.0.10 (pré-release)
+## 🔄 Atualizar pelo Hub
 
-- Atalho personalizado para a pasta principal, em vez de iniciar o executável pelo atalho.
-- Sem PowerShell intermediário, privilégios administrativos ou alterações nas proteções do Windows.
-- Preservação do perfil local e do canal de atualizações assinadas.
-- A mudança afeta o inicializador e exige instalação manual do novo pacote, a partir da seção Releases. A homologação completa no Windows permanece pendente.
+Se você usa a **1.0.11**, clique **Atualizar**, confirme o download assinado e continue jogando. A 1.1.0 será ativada somente depois que você fechar e abrir o Hub normalmente em momento conveniente. Não substitua arquivos manualmente nem interrompa o farm. O atualizador valida assinatura Ed25519, hash do bundle e hash de cada arquivo. A atualização não altera as partições C1–C4 nem apaga dados locais.
+
+Para versões antigas sem atualizador compatível, use o ZIP completo em uma pasta separada. A 1.0.8 não tem atualização automática. A atualização 1.0.10 → 1.0.11 e o rollback foram testados em ambiente isolado; mantenha o histórico da [release 1.0.11](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.0.11).
+
+**Rollback:** se a 1.1.0 estiver apenas preparada, cancele no diálogo **Atualizar**. Após ativar, encerre o farm normalmente, use **Atualizar → Restaurar versão anterior** e abra o Hub outra vez. A versão anterior esperada é a 1.0.11. Preserve `%APPDATA%\PokeIdleHubCommunity` e os cookies. Se precisar do ZIP, extraia a 1.0.11 em outra pasta; nunca misture arquivos. Consulte o guia de rollback incluído no ZIP.
+
+## 💎 Precificador, taxas e limites dos dados
+
+O [Precificador original do Brião](https://briaoale.github.io/tools/precificador-pokemon/), [Tendências](https://briaoale.github.io/tools/tendencias/) e Simulador continuam acessíveis na visualização isolada. O motor local incorpora componentes do [projeto Brião Tools](https://github.com/briaoAle/tools), copyright 2026 briaoAle, licença MIT, commit fixado `c9786bf298ca2a27577ba40a2f2638abbd02e200`. A licença acompanha o pacote.
+
+As taxas de venda e anúncio foram conferidas nos [termos oficiais do PokeIdle em 02/12/2026](https://pokeidle.io/terms). Confirme valores atuais no jogo. O Radar nunca inventa seis IVs, adicionais, preço em Coins, horário de publicação ou probabilidade de venda. Liquidez e score são **relativos e heurísticos**; vendas concluídas não revelam anúncios que ficaram sem vender. O motor do Brião tem limitação conhecida para refino.
+
+O indicador HTTP do farm mostra uma entrada passiva da página: tempo até a primeira resposta ou duração HTTP, não ping. O aumento temporário relatado após a 1.0.11 não foi reproduzido nem atribuído a uma causa. `farm.js` e sua exibição são iguais aos da 1.0.10/1.0.11.
 
 ## 🎯 Extensão /hunt
 
-1. Instale [/hunt for PokeIdle](https://chromewebstore.google.com/detail/hunt-for-pokeidle/mhnplloljgchpfpcpbhmcokmnefodjnh) no Chrome ou Edge, caso ainda não a possua.
-2. No Hub, clique em **Importar /hunt** e confirme a importação.
-3. Recarregue as contas. A integração é destinada às quatro sessões.
+Se desejar, instale [/hunt for PokeIdle](https://chromewebstore.google.com/detail/hunt-for-pokeidle/mhnplloljgchpfpcpbhmcokmnefodjnh) no Chrome ou Edge, importe pelo botão do Hub e recarregue as contas quando for conveniente. A extensão de terceiros não faz parte do ZIP.
 
-A extensão é de terceiros e não está incluída no ZIP.
+## 🔒 Privacidade, segurança e homologação
 
-## 💎 Precificador
+Sessões e dados financeiros ficam em `%APPDATA%\PokeIdleHubCommunity`. Não compartilhe essa pasta, cookies, credenciais nem backups pessoais. Nenhum token Twitch/Kick é armazenado pela central manual ou distribuído no pacote. O executável não possui assinatura digital de código própria; a assinatura Ed25519 protege especificamente o **canal de atualização**. Se Windows ou navegador emitir alerta, confira a origem e o hash; não desative proteções para forçar a execução.
 
-Abra a ficha do Pokémon, copie seu conteúdo usando a opção do jogo, entre em **Precificador · Gemas**, cole a ficha e consulte a estimativa. A versão 1.0.11 atualiza os links do [Precificador](https://briaoale.github.io/tools/precificador-pokemon/) e de [Tendências](https://briaoale.github.io/tools/tendencias/), além da navegação para o Simulador. Créditos ao Brião.
+O farm com contas reais por 48–72 horas **ainda não foi homologado** nesta versão. Por isso, Radar RMT e Farm Twitch & Kick ficam desativados por padrão. Um protocolo de homologação está incluído no ZIP. O projeto é gratuito, independente e não oficial; respeite os termos do PokeIdle, da Twitch, da Kick e dos criadores.
 
-## 🔒 Privacidade e segurança
+Relate problemas em [Issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues), sem publicar senhas, cookies ou informações pessoais.
 
-Os dados das sessões são armazenados localmente em `%APPDATA%\PokeIdleHubCommunity`. Não compartilhe essa pasta, cookies, credenciais ou backups pessoais.
+## ❓ Perguntas frequentes
 
-O executável não possui assinatura digital de código própria; a assinatura Ed25519 do canal de atualização é um mecanismo distinto. Caso o navegador ou Windows indique risco, não desative as proteções nem ignore o alerta. Aguarde a verificação do arquivo. A compatibilidade em outros computadores ainda está em homologação.
+**Como usar quatro contas?** Abra o Hub e alterne entre C1–C4. Cada uma tem sessão independente. Use apenas contas permitidas pelo jogo.
 
-## 🔄 Atualizações e suporte
+**O Radar compra Pokémon?** Não. Ele lê ofertas visíveis, compara referências e mostra estimativas; negociação e confirmação são manuais.
 
-Acompanhe as novas versões em [Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) e relate problemas em [Issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues). Não envie senhas, cookies ou informações pessoais nos relatos.
+**Posso usar o Brião sem os seis IVs?** O card mostra somente referência parcial identificada. Para precificação individual, cole a ficha completa com seis IVs no Radar ou no precificador original.
 
-**Já usa a 1.0.10?** Clique em **Atualizar** no Hub e confirme o download da 1.0.11. O pacote verificado será ativado na próxima abertura normal do aplicativo, sem reinício automático. Escolha um momento conveniente para fechar e reabrir o Hub.
+**Twitch/Kick coleta pontos ou envia `$pescar` a cada 11 minutos?** Não. O Hub abre o player oficial por sua ação, permite salvar/copiar o comando e gera lembretes locais quando você marca acompanhamento manual. Pontos e bônus são registros manuais. Automação exigiria mecanismo e permissão oficial do parceiro e das plataformas.
 
-A versão 1.0.8 não possui atualizador automático. A versão 1.0.9 introduziu o canal assinado, mas a atualização direta de 1.0.9 para 1.0.11 não foi homologada; para essas versões, utilize o ZIP completo da release atual. A atualização 1.0.10 → 1.0.11 e o rollback foram testados em ambiente isolado, com perfil sintético. A validação com contas reais permanece pendente.
-
-**Restaurar versão anterior:** conforme as notas da release, cancele uma atualização pendente pelo diálogo do Hub ou, após a ativação, utilize **Verificar atualizações → Restaurar versão anterior** e reabra normalmente. Preserve o ZIP da 1.0.10 para recuperação manual separada. A assinatura do canal não substitui a assinatura de código do executável.
-
-## ❓ Perguntas frequentes — PokeIdle com várias contas
-
-**Como abrir 4 abas do PokeIdle.io no PC?**  
-Baixe o Hub, extraia o ZIP e abra o executável. Use C1, C2, C3 e C4 para alternar entre as sessões independentes das suas contas. Utilize apenas contas e recursos permitidos pelas regras do jogo.
-
-**Existe um aplicativo de PokeIdle para Windows?**  
-O PokeIdle Hub Community é uma ferramenta desktop gratuita e não oficial para Windows 10/11 (64 bits). A versão pública atual é a 1.0.11, publicada como release estável; a homologação com contas reais permanece pendente.
-
-**Posso acompanhar XP/h, Gold/h e o mercado em várias contas?**  
-Sim. O Hub reúne o monitoramento do farm, gráficos e informações financeiras quando os dados estão disponíveis. O radar e o precificador auxiliam na análise do mercado; não compram ou vendem Pokémon automaticamente.
-
-**Preciso instalar Python ou usar quatro navegadores?**  
-Não. O Electron está incluído no pacote portátil; cada conta tem uma sessão independente dentro do Hub.
-
-**O aplicativo é oficial do PokeIdle.io?**  
-Não. É um projeto independente da comunidade, gratuito e sem vínculo com o jogo.
+**O Hub é oficial do PokeIdle?** Não. É um projeto da comunidade, sem vínculo com o jogo ou as plataformas de streaming.
 
 ## English — PokeIdle multi-account app for Windows
 
-PokeIdle Hub Community is a free, unofficial desktop companion for players who want to play PokeIdle.io with multiple tabs or accounts on a Windows PC.
+PokeIdle Hub Community 1.1.0 is a free, unofficial Windows 10/11 x64 companion for up to four separate PokeIdle game sessions. It includes farming statistics, a financial dashboard, investment history, a manual ROI calculator and an **optional, default-off** RMT Intelligence radar.
 
-- Manage up to four independent game sessions in a single window.
-- Monitor farming, XP/h, gold/h and available statistics.
-- Explore the market radar, purchase history, financial dashboard and Pokémon gem price estimates.
-- Review capture alerts and Depot information.
-- Keep local session data on your computer. No automatic buying or selling.
+**Download:** [PokeIdle_Hub_Community_1.1.0.zip](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.0/PokeIdle_Hub_Community_1.1.0.zip) · SHA-256 `0066b30d283a69e4fdc37e55b452c26b3e5607f96cd7a831512cae24e3ff47f8`. Extract the entire ZIP into a permanent folder and run **PokeIdle Hub Community.exe**. Electron is included; Python, PowerShell and administrator rights are not required.
 
-**Download and install:** Open [GitHub Releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases), download the portable Windows x64 ZIP, extract the complete archive and open **PokeIdle Hub Community.exe**. Choose C1–C4 and sign in to your own game accounts. You can also use a single account. Python and administrator privileges are not required.
+If you have **1.0.11**, click **Update**, approve the verified download and launch the Hub normally when convenient. It never restarts the farm automatically. To roll back, cancel a pending update or, after activation, close farming normally, choose **Update → Restore previous version**, and launch again. Keep your local profile and cookies. The expected prior version is 1.0.11.
 
-The current public release is **1.0.11**, published as a stable release on December 2, 2026. It fixes the Pokémon price calculator URL and navigation to Trends and Simulator. If you already use 1.0.10, click **Update**, confirm the download, and launch the Hub again when convenient; there is no automatic restart. The signed update and rollback passed isolated tests, but real-account farming and the calculator inside the Hub still require practical validation. RMT Intelligence 1.1.0 is experimental and not included. Calculator, Trends and Simulator by Brião. Windows compatibility on other computers is still being validated. The executable does not have its own digital signature; do not bypass security warnings or disable Windows protections. Follow the game's rules and account limits. See the Portuguese installation and security sections above for further details.
+The optional radar uses local observed offers and sales, public Brião Gem sales, a pinned local worker, relative trends and liquidity, and user-entered route costs. A full price quote needs all six IVs. Partial quotes are labeled and never used as Coin ROI. No sale probability or unknown attributes are invented. Fees were checked against the [PokeIdle terms](https://pokeidle.io/terms) on December 2, 2026. The app does not buy or sell automatically.
 
-## ℹ️ Aviso
+The optional Twitch/Kick panel lets you manually add official channel URLs, open the official player in your browser, save/copy per-channel commands, receive 11-minute local reminders, and track user-entered point goals and reward history. It does **not** connect via OAuth, determine online status or viewer balance, send chat, collect points, or redeem rewards automatically. PokeIdle partner rewards may differ from native platform points; enter the real channel rules. Both new modules default to off pending real-account validation.
 
-Projeto gratuito, independente e não oficial, sem vínculo com PokeIdle.io. Respeite as regras do jogo e os limites de contas. Marcas e ferramentas de terceiros pertencem aos respectivos titulares.
+No 48–72 hour live farm validation was performed. The reported HTTP timing spike after 1.0.11 was not reproduced or assigned a cause; that metric is passive HTTP timing, not ping. Existing C1–C4 sessions, cookies and the signed updater remain unchanged. The executable lacks a code-signing certificate; Ed25519 signs only the update channel. Do not bypass Windows or browser warnings. [Release notes](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.0) · [Issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues).
 
 ---
 
-**❤️ Criado por um jogador, para a comunidade.**
+**Projeto gratuito, independente e não oficial. Marcas e ferramentas de terceiros pertencem aos titulares.**
 
-⭐ Deixe uma estrela no GitHub para apoiar o projeto!

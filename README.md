@@ -106,3 +106,9 @@ No 48–72 hour live farm validation was performed. The reported HTTP timing spi
 ---
 
 **Projeto gratuito, independente e não oficial. Marcas e ferramentas de terceiros pertencem aos titulares.**
+
+## Comunidade / Community
+
+Leia [Código de conduta](CODE_OF_CONDUCT.md), [Como contribuir](CONTRIBUTING.md) e [Política de segurança](SECURITY.md). Issues e Pull Requests têm modelos para registrar impacto no farm, testes e rollback. O código original do Hub permanece **sem licença aberta** por decisão do mantenedor; não presuma permissão de redistribuição ou modificação. Componentes de terceiros mantêm suas licenças próprias.
+
+Read the [Code of Conduct](CODE_OF_CONDUCT.md), [Contributing Guide](CONTRIBUTING.md), and [Security Policy](SECURITY.md). The Hub's original code is **not under an open-source license** at this time; third-party components retain their own licenses.

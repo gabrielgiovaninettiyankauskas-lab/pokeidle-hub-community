@@ -1,4 +1,24 @@
-# 🎮 PokeIdle Hub Community — PokeIdle Multi Account Manager
+# PokeIdle Hub Community — downloads
+
+## Canal estável de atualização: 1.1.1
+
+O botão **Atualizar** do Hub continua apontando para a **1.1.1**. A 1.1.2 não será oferecida automaticamente antes da homologação crítica.
+
+## Pré-release experimental: 1.1.2
+
+![Experimental 1.1.2](https://img.shields.io/badge/1.1.2-Pr%C3%A9--release%20experimental-orange?style=flat-square)
+
+[Baixar ZIP experimental](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.2/PokeIdle_Hub_Community_1.1.2-REVISAO-NOVA.zip) · [Release e notas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.2) · [Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.2/manifest-1.1.2.json) · [SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.2/SHA256_1.1.2.txt)
+
+**SHA-256 do ZIP:** `b6bdfb24649b4e512b75de2c686fb07eef8f9264410433ae4f78ea1968798c3f`. Use esta versão em uma pasta e perfil de teste isolados; não substitua a instalação em farm. Radar e Farm Twitch & Kick continuam opcionais e desativados por padrão.
+
+A inspeção visual cobriu telas sem contas, anúncios ou vendas reais. O consumo foi medido somente em repouso. O reconhecimento de histórico e ofertas reais, o player/chat em condição real e o uso de GPU/rede ainda precisam de homologação. Pontos e recompensas são registros manuais; **não há** resgate automático, troca automática de streamers ou integração automática de `/hunt`. A 1.1.2 não foi liberada no canal assinado do botão Atualizar.
+
+**English:** 1.1.1 remains the stable automatic-update channel. 1.1.2 is an experimental prerelease for isolated testing via the ZIP above. Real-account market, sales and stream behavior remain unverified. Rewards are manual; automatic redemption, streamer switching and `/hunt` integration are deferred. The Update button does not offer 1.1.2.
+
+---
+
+## Detalhes da versão no canal automático (1.1.1)
 
 **Seu farm. Suas contas. Tudo em um só lugar.** Aplicativo gratuito e não oficial para Windows 10/11 x64. Reúne até quatro sessões independentes do PokeIdle.io, monitoramento do farm e uma Central Financeira local.
 

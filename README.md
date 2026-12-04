@@ -18,6 +18,24 @@ Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar
 
 ---
 
+## 🖼️ Veja o Hub em ação
+
+Confira telas reais do aplicativo e conheça a interface da versão 1.1.3.
+
+### 🎮 Visão geral — jogo e monitoramento de farm
+
+![PokeIdle Hub Community em uso, com jogo e monitoramento de farm](./12345.png)
+
+### 💰 Central Financeira — patrimônio e estratégia
+
+![Central Financeira do PokeIdle Hub Community](./1234.png)
+
+### 🛒 Investimentos — compras RMT
+
+![Histórico de compras RMT e investimentos do PokeIdle Hub Community](./123.png)
+
+---
+
 ## 🚀 Conheça os recursos
 
 | Recurso | O que você pode fazer |

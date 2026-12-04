@@ -1,0 +1,24 @@
+name: Sugerir recurso / Feature request
+description: Proponha uma melhoria concreta
+title: "[Recurso] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema a resolver
+      description: Explique a necessidade do usuário.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Descreva comportamento, controles e limites.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Impacto no farm, privacidade e desempenho
+      description: Informe riscos e como manter o recurso opcional.

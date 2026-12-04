@@ -1,5 +1,9 @@
 # 🎮 PokeIdle Hub Community
 
+<p align="center">
+  <img src="./screenshots/POKEIDLE%20HUB%20COMMUNITY%20%E2%80%94%20At%C3%A9%204%20Contas.png" alt="PokeIdle Hub Community — até 4 contas simultâneas" width="750">
+</p>
+
 **Seu farm. Suas contas. Seu patrimônio. Tudo em um só lugar.**
 
 Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar até quatro sessões do PokeIdle.io, acompanhar o rendimento do farm e facilitar suas decisões.

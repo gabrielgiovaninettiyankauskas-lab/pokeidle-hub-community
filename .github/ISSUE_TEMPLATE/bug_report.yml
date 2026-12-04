@@ -1,0 +1,43 @@
+name: Relatar erro / Bug report
+description: Relate um problema sem dados pessoais
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Não inclua cookies, senhas, tokens, chaves ou capturas com dados pessoais. Para vulnerabilidades, siga SECURITY.md."
+  - type: input
+    id: version
+    attributes:
+      label: Versão do Hub
+      placeholder: "1.1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o resultado observado e o esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Como reproduzir?
+      description: Use uma instalação ou perfil de teste quando possível.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impacto
+      options:
+        - Interface
+        - Atualização ou rollback
+        - Farm ou sessões
+        - Radar RMT
+        - Twitch e Kick
+        - Outro
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidências sem dados pessoais
+      description: Logs ou capturas redigidos, se disponíveis.

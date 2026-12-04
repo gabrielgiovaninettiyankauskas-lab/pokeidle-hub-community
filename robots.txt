@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/sitemap.xml

@@ -18,6 +18,23 @@ Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar
 
 ---
 
+## 🚀 Conheça os recursos
+
+| Recurso | O que você pode fazer |
+| --- | --- |
+| 🎮 **Multi Account** | Gerenciar até quatro sessões independentes. |
+| 📊 **Monitor de Farm** | Acompanhar XP/h, Gold/h e abates por conta. |
+| 💎 **Precificador Brião** | Avaliar Pokémon, comparar fichas e simular níveis e evoluções. |
+| 🔎 **Radar RMT** | Consultar referências de mercado, tendências e oportunidades. |
+| 💰 **Central Financeira** | Organizar patrimônio, investimentos, compras e custos. |
+| 📈 **Minhas Vendas** | Acompanhar resultados, descontos, quantidades e tempo em carteira. |
+| 🎯 **/hunt nativo** | Comparar hunts, previsões oficiais e simular um encontro PvE. |
+| 🌙 **Relatório Noturno** | Analisar taxas observadas e cobertura das medições. |
+| 🎥 **Twitch & Kick** | Organizar canais, acompanhar recompensas e expiração de bônus. |
+| 🔄 **Atualizador** | Receber atualizações assinadas e restaurar a versão anterior. |
+
+---
+
 ## 🖼️ Veja o Hub em ação
 
 Confira telas reais do aplicativo e conheça a interface da versão 1.1.3.
@@ -35,21 +52,6 @@ Confira telas reais do aplicativo e conheça a interface da versão 1.1.3.
 ![Histórico de compras RMT e investimentos do PokeIdle Hub Community](./123.png)
 
 ---
-
-## 🚀 Conheça os recursos
-
-| Recurso | O que você pode fazer |
-| --- | --- |
-| 🎮 **Multi Account** | Gerenciar até quatro sessões independentes. |
-| 📊 **Monitor de Farm** | Acompanhar XP/h, Gold/h e abates por conta. |
-| 💎 **Precificador Brião** | Avaliar Pokémon, comparar fichas e simular níveis e evoluções. |
-| 🔎 **Radar RMT** | Consultar referências de mercado, tendências e oportunidades. |
-| 💰 **Central Financeira** | Organizar patrimônio, investimentos, compras e custos. |
-| 📈 **Minhas Vendas** | Acompanhar resultados, descontos, quantidades e tempo em carteira. |
-| 🎯 **/hunt nativo** | Comparar hunts, previsões oficiais e simular um encontro PvE. |
-| 🌙 **Relatório Noturno** | Analisar taxas observadas e cobertura das medições. |
-| 🎥 **Twitch & Kick** | Organizar canais, acompanhar recompensas e expiração de bônus. |
-| 🔄 **Atualizador** | Receber atualizações assinadas e restaurar a versão anterior. |
 
 ## ✨ Destaques da 1.1.3
 

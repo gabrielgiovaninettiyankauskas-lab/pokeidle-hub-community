@@ -1,30 +1,12 @@
-# 🎮 PokeIdle Hub Community
+# PokeIdle Hub Community
 
-<p align="center">
-  <img src="./screenshots/POKEIDLE%20HUB%20COMMUNITY%20%E2%80%94%20At%C3%A9%204%20Contas.png" alt="PokeIdle Hub Community — até 4 contas simultâneas" width="750">
-</p>
+Aplicativo gratuito para Windows 10 e 11 de 64 bits. Abra até quatro contas de PokeIdle em uma janela, acompanhe XP/h e Gold/h por sessão e compare o resultado de cada hunt. Na Central Financeira, você pode vincular compras e vendas e conferir quanto ganhou ou perdeu.
 
-**Seu farm. Suas contas. Seu patrimônio. Tudo em um só lugar.**
+**[Baixar a versão 1.1.3 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 
-Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar até quatro sessões do PokeIdle.io, acompanhar o rendimento do farm e facilitar suas decisões.
+![PokeIdle Hub Community com ferramentas para farm, mercado e até quatro contas](imagens/capa.webp)
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-1.1.3-blue?style=flat-square)
-![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-blue?style=flat-square)
-![Gratuito](https://img.shields.io/badge/100%25-Gratuito-green?style=flat-square)
-![Contas](https://img.shields.io/badge/Sess%C3%B5es-At%C3%A9%204-purple?style=flat-square)
-
-[![BAIXAR AGORA — V1.1.3](https://img.shields.io/badge/BAIXAR%20AGORA-V1.1.3-success?style=for-the-badge&logo=windows)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip)
-[![APOIAR O PROJETO](https://img.shields.io/badge/APOIAR-O%20PROJETO-orange?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
-
-**Versão 1.1.3 · Gratuito · Portátil · Windows x64**
-
-**[🌐 Site do PokeIdle Hub Community](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/)** · [English website](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/) · [Guia de até 4 contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/) · [Farm e hunts](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/farm-hunts/) · [Precificador e mercado](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/precificador-mercado/)
-
-[📥 Download direto](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip) · [🆕 Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [🌎 English](#english--pokeidle-multi-account-app-for-windows) · [📦 Todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases)
-
----
-
-## 🚀 Conheça os recursos
+## O que você pode fazer no Hub
 
 | Recurso | O que você pode fazer |
 | --- | --- |
@@ -43,19 +25,19 @@ Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar
 
 ## 🖼️ Veja o Hub em ação
 
-Confira telas reais do aplicativo e conheça a interface da versão 1.1.3. As capturas incluem uma assinatura visual sobreposta do projeto.
+Selecione uma captura para abrir a imagem original e ler os detalhes.
 
 ### 🎮 Visão geral — jogo e monitoramento de farm
 
-![PokeIdle Hub Community em uso, com jogo e monitoramento de farm](./screenshots/hub-em-uso.png)
+[![PokeIdle Hub Community em uso, com jogo e monitoramento de farm](imagens/farm.webp)](screenshots/hub-em-uso.png)
 
 ### 💰 Central Financeira — patrimônio e estratégia
 
-![Central Financeira do PokeIdle Hub Community](./screenshots/patrimonio.png)
+[![Central Financeira do PokeIdle Hub Community](imagens/patrimonio.webp)](screenshots/patrimonio.png)
 
 ### 🛒 Investimentos — compras RMT
 
-![Histórico de compras RMT e investimentos do PokeIdle Hub Community](./screenshots/compras-rmt.png)
+[![Histórico de compras RMT e investimentos do PokeIdle Hub Community](imagens/compras.webp)](screenshots/compras-rmt.png)
 
 ---
 
@@ -109,7 +91,7 @@ Radar RMT e Farm Twitch & Kick começam desativados em perfis novos.
 4. Abra **PokeIdle Hub Community.exe**. O Electron está incluído.
 5. Entre nas suas próprias contas em C1–C4, respeitando as regras do jogo.
 
-## 🔄 Atualize sem reiniciar o farm automaticamente
+## Atualização e restauração da versão anterior
 
 Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.1.3 será ativada na próxima abertura normal do aplicativo.
 
@@ -127,9 +109,21 @@ Para voltar, use **Verificar atualizações → Restaurar versão anterior** e a
 - A homologação prolongada com contas autenticadas e a medição de GPU e rede sob carga real ainda estão pendentes. O perfil pessoal e o farm em execução ficaram fora dos testes.
 - Não compartilhe cookies, senhas, dados pessoais ou a pasta do perfil.
 
-## ⭐ Faça parte da comunidade
+## Perguntas frequentes
 
-Gostou do Hub? Deixe uma estrela no GitHub e ajude outras pessoas a conhecer o projeto!
+**Preciso usar as quatro contas?** Você pode começar pela C1 e abrir as demais conforme precisar. Cada sessão tem seu próprio login.
+
+**Qual hunt rende mais?** Compare janelas de duração semelhante e confira os bônus de cada conta. O [guia de farm](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/farm-hunts/) traz um exemplo de cálculo de XP/h e explica como ler períodos sem amostra.
+
+**Como saber se lucrei numa venda?** Vincule a compra à venda em Minhas Vendas e confira custo, quantidade, taxas e moeda. Veja o [exemplo de lucro e ROI](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/precificador-mercado/).
+
+**Preciso fechar o jogo para baixar uma atualização?** Nas versões compatíveis, você pode baixar o pacote enquanto joga. O Hub aplica a atualização na próxima abertura normal.
+
+**Preciso instalar o Electron?** Ele já acompanha o ZIP. Se a primeira abertura falhar, confira a arquitetura do Windows, o SHA-256 e a extração de todos os arquivos. Veja o [guia de instalação e contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/).
+
+## Suporte e comunidade
+
+Para relatar um erro, informe a versão do Hub e o que apareceu na tela. Remova nomes de conta e dados pessoais das capturas. Se o Hub ajudou no seu farm, você pode marcar o repositório com uma estrela.
 
 [⭐ Ver projeto](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community) · [🐛 Reportar um problema](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues) · [☕ Apoiar voluntariamente](https://livepix.gg/gabrielgiovaninetti)
 
@@ -144,40 +138,4 @@ Projeto independente da comunidade, sem afiliação oficial ao PokeIdle, à Twit
 
 ---
 
-## English — PokeIdle multi-account app for Windows
-
-**Your farm. Your accounts. Your portfolio. All in one place.**
-
-PokeIdle Hub Community 1.1.3 is a free, unofficial Windows 10/11 x64 companion for up to four independent PokeIdle sessions.
-
-[![DOWNLOAD V1.1.3](https://img.shields.io/badge/DOWNLOAD-V1.1.3-success?style=for-the-badge&logo=windows)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip)
-
-### 🚀 Features
-
-- **Multi-account and farm monitoring:** four independent sessions, XP/h, Gold/h and farming statistics.
-- **Built-in Brião calculator:** six-IV quotes, two-sheet comparisons, catalog-based level and evolution simulations, market curves, comparable sales and confidence.
-- **Radar RMT and Opportunities:** market references and trends. Coins and Gems remain separate; incomplete listings stay in review and partial estimates stay out of ROI.
-- **Financial dashboard and sales:** linked purchase costs, recorded sales, deductions, quantities, holding time and ROI. No automatic market transactions.
-- **Native /hunt:** official map forecasts, per-account measurements and single-encounter PvE estimates, shown separately. Coverage depends on map regions read.
-- **Night report:** observed farming rates, sample coverage and missing data.
-- **Optional Twitch & Kick:** official pages and chat, reward tracking and recorded bonus activation confirmation. Windows users can paste visible amounts or cropped images for local recognition and confirm before saving. Channel switching uses official status where available and was tested with simulated responses.
-
-### 📥 Install and update
-
-Download the ZIP, verify the [SHA-256 checksum](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/SHA256_1.1.3.txt), extract it and run **PokeIdle Hub Community.exe**. Electron is included.
-
-In a compatible version, select **Check for updates**, approve the signed download and continue farming. The update applies on the next normal launch. To roll back, select **Restore previous version** and reopen when convenient. Keep your local profile and sessions.
-
-### 🔒 Limits and security
-
-Radar and stream tools are opt-in in new profiles. Creator catalogs require creator authorization. **Automatic viewer balance lookup, reward redemption and bonus renewal are unavailable in 1.1.3.** Channel switching still needs live validation.
-
-The updater uses Ed25519 signatures and file hashes; the portable executable has no separate Authenticode signature. The ZIP and updater bundle were checked in an isolated environment. Long-running authenticated sessions and GPU/network measurements under real load remain pending.
-
-[Release notes](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [Signed manifest](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/manifest-1.1.3.json) · [Rollback guide](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/ROLLBACK_1.1.3.md) · [Report issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues) · [Support the project](https://livepix.gg/gabrielgiovaninetti)
-
-MIT components from Brião Tools and the Idleterino chat window are credited above. This is a free, independent community project, not affiliated with PokeIdle, Twitch or Kick.
-
----
-
-**🎮 PokeIdle Hub Community — feito para a comunidade.**
+[English documentation](README.en.md)

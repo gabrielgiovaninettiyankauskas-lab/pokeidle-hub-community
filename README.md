@@ -1,6 +1,6 @@
 # PokeIdle Hub Community
 
-Aplicativo gratuito para Windows 10 e 11 de 64 bits. Abra até quatro contas de PokeIdle em uma janela, acompanhe XP/h e Gold/h por sessão e compare o resultado de cada hunt. Na Central Financeira, você pode vincular compras e vendas e conferir quanto ganhou ou perdeu.
+PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.
 
 **[Baixar a versão 1.1.3 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 

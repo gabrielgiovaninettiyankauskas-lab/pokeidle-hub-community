@@ -18,6 +18,8 @@ Aplicativo gratuito e independente para Windows 10/11 x64, criado para organizar
 
 **Versão 1.1.3 · Gratuito · Portátil · Windows x64**
 
+**[🌐 Site do PokeIdle Hub Community](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/)** · [English website](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/) · [Guia de até 4 contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/) · [Farm e hunts](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/farm-hunts/) · [Precificador e mercado](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/precificador-mercado/)
+
 [📥 Download direto](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip) · [🆕 Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [🌎 English](#english--pokeidle-multi-account-app-for-windows) · [📦 Todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases)
 
 ---

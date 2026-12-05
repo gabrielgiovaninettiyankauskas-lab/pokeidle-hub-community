@@ -1,2 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/</loc></url><url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/multi-account/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/farm-hunts/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/farm-hunts/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/precificador-mercado/</loc></url>
+  <url><loc>https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/price-calculator-market/</loc></url>
+</urlset>

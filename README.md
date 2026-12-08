@@ -2,9 +2,9 @@
 
 PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.
 
-[![Baixar - Windows 10/11](https://img.shields.io/badge/Baixar-Windows_10%2F11-2ea043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/PokeIdle_Hub_Community_1.2.16.zip) [![Versão 1.2.16](https://img.shields.io/badge/Vers%C3%A3o-1.2.16-77e6cf?style=for-the-badge)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.16) [![Apoiar no LivePix](https://img.shields.io/badge/Apoiar-LivePix-9b59b6?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
+[![Baixar - Windows 10/11](https://img.shields.io/badge/Baixar-Windows_10%2F11-2ea043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/PokeIdle_Hub_Community_1.2.17.zip) [![Versão 1.2.17](https://img.shields.io/badge/Vers%C3%A3o-1.2.17-77e6cf?style=for-the-badge)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.17) [![Apoiar no LivePix](https://img.shields.io/badge/Apoiar-LivePix-9b59b6?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
 
-**[Baixar a versão 1.2.16 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/PokeIdle_Hub_Community_1.2.16.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.16) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
+**[Baixar a versão 1.2.17 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/PokeIdle_Hub_Community_1.2.17.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.17) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 
 ![PokeIdle Hub Community com ferramentas para farm, mercado e até quatro contas](imagens/capa.webp)
 
@@ -46,7 +46,9 @@ Selecione uma captura para abrir a imagem original e ler os detalhes.
 
 ---
 
-## ✨ Destaques da 1.2.16
+## ✨ Destaques da 1.2.17
+
+- **Reiniciar sem erro após atualizar.** Ao clicar em "Reiniciar agora para aplicar", o Hub mostrava um erro de JavaScript e só atualizava depois de clicar em OK. A causa era uma view já destruída no desligamento — agora o fechamento é blindado e o reinício aplica a atualização sem erro.
 
 ### 💎 Precificador integrado
 
@@ -84,7 +86,7 @@ Organize canais, acesse páginas oficiais de transmissão e chat, acompanhe reco
 - Confirmação da ativação quando o prazo observado no jogo corresponde a um recebimento registrado.
 - Troca opcional de canais usando status oficial, quando disponível, com lógica testada em simulação.
 - Recompensa preferida por canal (+15% XP etc.): o Hub lê as recompensas do painel do jogo mesmo com ele fechado e avisa quando a preferida fica pronta.
-- Auto-resgate duplo: dois painéis separados, um da Twitch e um da Kick — 1 bônus por plataforma, resgatado sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário. Com o clique automático ativado (opt-in, desligado por padrão), o Hub clica em 2 passos — recompensa, depois confirmar — só na loja oficial e só quando a recompensa está pronta. As recompensas lidas no painel do jogo agora aparecem no seletor — custo com sufixo, custo vazio e ícone sem tipo não apagam mais a recompensa — e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick, sempre rotulado como padrão. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem; desmutar funciona, com slider de volume por plataforma; qualidade 160p na Twitch via embed oficial (na Kick não há rota oficial). Abrir a live, abrir a loja ou clicar em "Ver recompensas" já lista as recompensas do canal aberto, com auto-resgate em 1 clique por recompensa — o saldo é opcional, sem saldo o resgate dispara quando o boost anterior expira. Na 1.2.16 a lista de recompensas virou uma lojinha: todas as recompensas lidas aparecem, da mais barata para a mais cara, cada uma com o selo da plataforma (roxo na Twitch, verde na Kick), o nome do canal, o custo e o botão de ativar o auto-resgate; e quando não há nada para ler o Hub diz o motivo de verdade por conta, em vez de ficar em "aguardando". O botão de mudo agora mostra o estado atual — "Com som" quando está saindo som, "Mudo" quando está mudo — e o controle de volume começa com som no painel, só a live começa muda; subir o volume tira o som. Na 1.2.16 o Hub lê as recompensas sozinho a cada 5 s, sem clicar em nada: quando os dois painéis estavam no jogo, a Twitch vencia e a Kick nunca chegava na lista — agora os dois painéis são lidos, e a Central mostra por conta o que a leitura viu, com a última leitura válida e o horário. E o "Conferir Live" não recarrega mais a live: só mostra a live que já está rodando, sem parar os pontos.
+- Auto-resgate duplo: dois painéis separados, um da Twitch e um da Kick — 1 bônus por plataforma, resgatado sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário. Com o clique automático ativado (opt-in, desligado por padrão), o Hub clica em 2 passos — recompensa, depois confirmar — só na loja oficial e só quando a recompensa está pronta. As recompensas lidas no painel do jogo agora aparecem no seletor — custo com sufixo, custo vazio e ícone sem tipo não apagam mais a recompensa — e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick, sempre rotulado como padrão. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem; desmutar funciona, com slider de volume por plataforma; qualidade 160p na Twitch via embed oficial (na Kick não há rota oficial). Abrir a live, abrir a loja ou clicar em "Ver recompensas" já lista as recompensas do canal aberto, com auto-resgate em 1 clique por recompensa — o saldo é opcional, sem saldo o resgate dispara quando o boost anterior expira. Na 1.2.17 a lista de recompensas virou uma lojinha: todas as recompensas lidas aparecem, da mais barata para a mais cara, cada uma com o selo da plataforma (roxo na Twitch, verde na Kick), o nome do canal, o custo e o botão de ativar o auto-resgate; e quando não há nada para ler o Hub diz o motivo de verdade por conta, em vez de ficar em "aguardando". O botão de mudo agora mostra o estado atual — "Com som" quando está saindo som, "Mudo" quando está mudo — e o controle de volume começa com som no painel, só a live começa muda; subir o volume tira o som. Na 1.2.17 o Hub lê as recompensas sozinho a cada 5 s, sem clicar em nada: quando os dois painéis estavam no jogo, a Twitch vencia e a Kick nunca chegava na lista — agora os dois painéis são lidos, e a Central mostra por conta o que a leitura viu, com a última leitura válida e o horário. E o "Conferir Live" não recarrega mais a live: só mostra a live que já está rodando, sem parar os pontos.
 
 **Importante:** a consulta automática do saldo do espectador continua indisponível — o saldo é informado por você na Central. O catálogo depende de autorização do criador. A troca de canais ainda precisa de validação com lives reais.
 
@@ -100,7 +102,7 @@ Veja as quatro contas ao mesmo tempo numa grade 2x2, com zoom de ajuste para o j
 
 ### ⚡ Desempenho
 
-O cartão Desempenho, em Configurações, mostra CPU e RAM reais do Hub no modo normal e no modo leve. O Farm ao Vivo fica sempre no ciclo de 5 s, mesmo no modo leve, o gráfico não some mais no Modo leve (histórico salvo a cada 45 s) e o XP/h mantém o último valor conhecido quando a leitura atrasa, e a janela abre centralizada na tela. Na 1.2.16 o gráfico do Farm ao Vivo voltou a mostrar as 4 contas com farm ativo: a taxa de XP de cada conta não some mais quando as leituras chegam espaçadas. O cartão também mostra o estado da economia de bateria do jogo quando o controle está visível no jogo — se não houver controle visível, mostra "não detectada".
+O cartão Desempenho, em Configurações, mostra CPU e RAM reais do Hub no modo normal e no modo leve. O Farm ao Vivo fica sempre no ciclo de 5 s, mesmo no modo leve, o gráfico não some mais no Modo leve (histórico salvo a cada 45 s) e o XP/h mantém o último valor conhecido quando a leitura atrasa, e a janela abre centralizada na tela. Na 1.2.17 o gráfico do Farm ao Vivo voltou a mostrar as 4 contas com farm ativo: a taxa de XP de cada conta não some mais quando as leituras chegam espaçadas. O cartão também mostra o estado da economia de bateria do jogo quando o controle está visível no jogo — se não houver controle visível, mostra "não detectada".
 
 ### 🔄 Painel de atualização visível
 
@@ -108,23 +110,23 @@ O painel de atualização agora aparece na frente do jogo, com progresso real, v
 
 ## 📥 Instalação — Windows 10/11 x64
 
-1. [Baixe o ZIP da versão 1.2.16](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/PokeIdle_Hub_Community_1.2.16.zip) — já é a versão atual.
-2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/SHA256_1.2.16.txt).
+1. [Baixe o ZIP da versão 1.2.17](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/PokeIdle_Hub_Community_1.2.17.zip) — já é a versão atual.
+2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/SHA256_1.2.17.txt).
 3. Clique com o botão direito no ZIP e escolha **Extrair Tudo**. Mantenha os arquivos juntos em uma pasta permanente.
 4. Abra **PokeIdle Hub Community.exe**. O Electron está incluído.
 5. Entre nas suas próprias contas em C1–C4, respeitando as regras do jogo.
 
-O ZIP já é a versão atual (1.2.16). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
+O ZIP já é a versão atual (1.2.17). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
 
 ## Atualização e restauração da versão anterior
 
-Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.16 será ativada na próxima abertura normal do aplicativo.
+Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.17 será ativada na próxima abertura normal do aplicativo.
 
 O atualizador verifica a assinatura Ed25519 e os hashes do pacote e dos arquivos. O perfil e as sessões C1–C4 ficam em `%APPDATA%\PokeIdleHubCommunity`.
 
 Para voltar, use **Verificar atualizações → Restaurar versão anterior** e abra o Hub normalmente quando for conveniente.
 
-[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/manifest-1.2.16.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/SHA256_1.2.16.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/ROLLBACK_1.2.16.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.16/NOTAS_1.2.16.md)
+[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/manifest-1.2.17.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/SHA256_1.2.17.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/ROLLBACK_1.2.17.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.17/NOTAS_1.2.17.md)
 
 ## 🔒 Segurança e transparência
 
@@ -146,7 +148,7 @@ Para voltar, use **Verificar atualizações → Restaurar versão anterior** e a
 
 **Preciso instalar o Electron?** Ele já acompanha o ZIP. Se a primeira abertura falhar, confira a arquitetura do Windows, o SHA-256 e a extração de todos os arquivos. Veja o [guia de instalação e contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/).
 
-**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.16 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, com o clique automático ativado (opt-in, desligado por padrão), clica em 2 passos — recompensa, depois confirmar — na loja oficial. As recompensas lidas no painel do jogo agora aparecem no seletor, e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem. A confirmação só vale após a ativação observada no jogo. A consulta automática do saldo do espectador continua indisponível: o saldo é informado por você na Central. O catálogo oficial depende de autorização do criador. Na 1.2.16 o Hub lê os painéis Twitch e Kick sozinho a cada 5 s, sem clicar em nada, e o "Conferir Live" não recarrega mais a live.
+**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.17 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, com o clique automático ativado (opt-in, desligado por padrão), clica em 2 passos — recompensa, depois confirmar — na loja oficial. As recompensas lidas no painel do jogo agora aparecem no seletor, e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem. A confirmação só vale após a ativação observada no jogo. A consulta automática do saldo do espectador continua indisponível: o saldo é informado por você na Central. O catálogo oficial depende de autorização do criador. Na 1.2.17 o Hub lê os painéis Twitch e Kick sozinho a cada 5 s, sem clicar em nada, e o "Conferir Live" não recarrega mais a live.
 
 ## Suporte e comunidade
 

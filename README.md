@@ -2,6 +2,8 @@
 
 PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.
 
+[![Baixar - Windows 10/11](https://img.shields.io/badge/Baixar-Windows_10%2F11-2ea043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.14/PokeIdle_Hub_Community_1.2.14.zip) [![Versão 1.2.14](https://img.shields.io/badge/Vers%C3%A3o-1.2.14-77e6cf?style=for-the-badge)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.14) [![Apoiar no LivePix](https://img.shields.io/badge/Apoiar-LivePix-9b59b6?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
+
 **[Baixar a versão 1.2.14 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.14/PokeIdle_Hub_Community_1.2.14.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.14) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 
 ![PokeIdle Hub Community com ferramentas para farm, mercado e até quatro contas](imagens/capa.webp)

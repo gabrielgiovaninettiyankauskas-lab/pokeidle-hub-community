@@ -2,7 +2,7 @@
 
 PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.
 
-**[Baixar a versão 1.2.11 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/PokeIdle_Hub_Community_1.2.11.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.11) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
+**[Baixar a versão 1.2.12 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/PokeIdle_Hub_Community_1.2.12.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.12) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 
 ![PokeIdle Hub Community com ferramentas para farm, mercado e até quatro contas](imagens/capa.webp)
 
@@ -44,7 +44,7 @@ Selecione uma captura para abrir a imagem original e ler os detalhes.
 
 ---
 
-## ✨ Destaques da 1.2.11
+## ✨ Destaques da 1.2.12
 
 ### 💎 Precificador integrado
 
@@ -82,7 +82,7 @@ Organize canais, acesse páginas oficiais de transmissão e chat, acompanhe reco
 - Confirmação da ativação quando o prazo observado no jogo corresponde a um recebimento registrado.
 - Troca opcional de canais usando status oficial, quando disponível, com lógica testada em simulação.
 - Recompensa preferida por canal (+15% XP etc.): o Hub lê as recompensas do painel do jogo mesmo com ele fechado e avisa quando a preferida fica pronta.
-- Auto-resgate duplo: dois painéis separados, um da Twitch e um da Kick — 1 bônus por plataforma, resgatado sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário. Com o clique automático ativado (opt-in, desligado por padrão), o Hub clica em 2 passos — recompensa, depois confirmar — só na loja oficial e só quando a recompensa está pronta.
+- Auto-resgate duplo: dois painéis separados, um da Twitch e um da Kick — 1 bônus por plataforma, resgatado sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário. Com o clique automático ativado (opt-in, desligado por padrão), o Hub clica em 2 passos — recompensa, depois confirmar — só na loja oficial e só quando a recompensa está pronta. As recompensas lidas no painel do jogo agora aparecem no seletor — custo com sufixo, custo vazio e ícone sem tipo não apagam mais a recompensa — e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick, sempre rotulado como padrão.
 
 **Importante:** a consulta automática do saldo do espectador continua indisponível — o saldo é informado por você na Central. O catálogo depende de autorização do criador. A troca de canais ainda precisa de validação com lives reais.
 
@@ -106,23 +106,23 @@ O painel de atualização agora aparece na frente do jogo, com progresso real, v
 
 ## 📥 Instalação — Windows 10/11 x64
 
-1. [Baixe o ZIP da versão 1.2.11](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/PokeIdle_Hub_Community_1.2.11.zip) — já é a versão atual.
-2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/SHA256_1.2.11.txt).
+1. [Baixe o ZIP da versão 1.2.12](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/PokeIdle_Hub_Community_1.2.12.zip) — já é a versão atual.
+2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/SHA256_1.2.12.txt).
 3. Clique com o botão direito no ZIP e escolha **Extrair Tudo**. Mantenha os arquivos juntos em uma pasta permanente.
 4. Abra **PokeIdle Hub Community.exe**. O Electron está incluído.
 5. Entre nas suas próprias contas em C1–C4, respeitando as regras do jogo.
 
-O ZIP já é a versão atual (1.2.11). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
+O ZIP já é a versão atual (1.2.12). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
 
 ## Atualização e restauração da versão anterior
 
-Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.11 será ativada na próxima abertura normal do aplicativo.
+Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.12 será ativada na próxima abertura normal do aplicativo.
 
 O atualizador verifica a assinatura Ed25519 e os hashes do pacote e dos arquivos. O perfil e as sessões C1–C4 ficam em `%APPDATA%\PokeIdleHubCommunity`.
 
 Para voltar, use **Verificar atualizações → Restaurar versão anterior** e abra o Hub normalmente quando for conveniente.
 
-[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/manifest-1.2.11.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/SHA256_1.2.11.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/ROLLBACK_1.2.11.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.11/NOTAS_1.2.11.md)
+[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/manifest-1.2.12.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/SHA256_1.2.12.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/ROLLBACK_1.2.12.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.12/NOTAS_1.2.12.md)
 
 ## 🔒 Segurança e transparência
 
@@ -144,7 +144,7 @@ Para voltar, use **Verificar atualizações → Restaurar versão anterior** e a
 
 **Preciso instalar o Electron?** Ele já acompanha o ZIP. Se a primeira abertura falhar, confira a arquitetura do Windows, o SHA-256 e a extração de todos os arquivos. Veja o [guia de instalação e contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/).
 
-**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.11 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, com o clique automático ativado (opt-in, desligado por padrão), clica em 2 passos — recompensa, depois confirmar — na loja oficial. A confirmação só vale após a ativação observada no jogo. A consulta automática do saldo do espectador continua indisponível: o saldo é informado por você na Central. O catálogo oficial depende de autorização do criador.
+**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.12 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, com o clique automático ativado (opt-in, desligado por padrão), clica em 2 passos — recompensa, depois confirmar — na loja oficial. As recompensas lidas no painel do jogo agora aparecem no seletor, e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick. A confirmação só vale após a ativação observada no jogo. A consulta automática do saldo do espectador continua indisponível: o saldo é informado por você na Central. O catálogo oficial depende de autorização do criador.
 
 ## Suporte e comunidade
 

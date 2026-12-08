@@ -1,0 +1,33 @@
+name: Build portable ZIP
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versão (ex.: 1.2.10) — a Release e o canal já devem existir"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar ZIP base 1.1.3 e bundle assinado
+        run: |
+          curl -sL -o base-1.1.3.zip https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip
+          echo "d6a4271b37a592b6581d3a77f671d6fd2b6bae0505cd1490ff5013507cfe5e98  base-1.1.3.zip" | sha256sum -c -
+          curl -sL -o hub-update-${{ inputs.version }}.json https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v${{ inputs.version }}/hub-update-${{ inputs.version }}.json
+
+      - name: Montar ZIP portátil
+        run: node scripts/build-portable-zip.js ${{ inputs.version }} base-1.1.3.zip hub-update-${{ inputs.version }}.json out
+
+      - name: Publicar arquivos na Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v${{ inputs.version }} out/PokeIdle_Hub_Community_${{ inputs.version }}.zip out/SHA256_${{ inputs.version }}.txt out/NOTAS_${{ inputs.version }}.md out/ROLLBACK_${{ inputs.version }}.md out/manifest-${{ inputs.version }}.json --clobber

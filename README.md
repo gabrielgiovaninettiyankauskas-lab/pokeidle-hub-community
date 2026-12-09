@@ -2,9 +2,9 @@
 
 PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.
 
-[![Baixar - Windows 10/11](https://img.shields.io/badge/Baixar-Windows_10%2F11-2ea043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/PokeIdle_Hub_Community_1.2.38.zip) [![Versão 1.2.38](https://img.shields.io/badge/Vers%C3%A3o-1.2.38-77e6cf?style=for-the-badge)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.38) [![Apoiar no LivePix](https://img.shields.io/badge/Apoiar-LivePix-9b59b6?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
+[![Baixar - Windows 10/11](https://img.shields.io/badge/Baixar-Windows_10%2F11-2ea043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/PokeIdle_Hub_Community_1.2.39.zip) [![Versão 1.2.39](https://img.shields.io/badge/Vers%C3%A3o-1.2.39-77e6cf?style=for-the-badge)](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.39) [![Apoiar no LivePix](https://img.shields.io/badge/Apoiar-LivePix-9b59b6?style=for-the-badge)](https://livepix.gg/gabrielgiovaninetti)
 
-**[Baixar a versão 1.2.38 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/PokeIdle_Hub_Community_1.2.38.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.38) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
+**[Baixar a versão 1.2.39 para Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/PokeIdle_Hub_Community_1.2.39.zip)** · [Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.39) · [Site e guias em português](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English documentation](README.en.md)
 
 ![PokeIdle Hub Community com ferramentas para farm, mercado e até quatro contas](imagens/capa.webp)
 
@@ -46,7 +46,9 @@ Selecione uma captura para abrir a imagem original e ler os detalhes.
 
 ---
 
-## ✨ Destaques da 1.2.38
+## ✨ Destaques da 1.2.39
+
+- **Botão para abrir o painel do Rotom Sniper.** Na 1.2.38 o Rotom Sniper veio ligado por padrão, mas não havia como abrir o painel dele (Cockpit) pelo Hub — e é no Cockpit que se criam as regras de snipe, os tetos de preço e a reposição. Agora o cartão do Rotom na aba EXTENSÕES tem o botão "Abrir painel do Rotom Sniper", que abre o Cockpit numa janela do Hub (1160×760, como no Chrome). O painel abre na sessão da conta C1 e edita as regras da C1 — cada conta tem as próprias regras, então o que você configurar ali vale para a C1 (não muda C2–C4). Com o Rotom desligado, o botão fica indisponível com o aviso "Ligue o Rotom Sniper para abrir o painel". A URL do painel usa o id da extensão em tempo de execução, nunca o id da loja fixado.
 
 - **Rotom Sniper incluído e ligado por padrão.** O Hub agora inclui a extensão Rotom Sniper - Assistente PokéIdle (de terceiro, v1.5.10), ligada por padrão, integrada como o /hunt. Ela opera dentro da sessão do jogo (C1–C4) e, com o sniper automático ligado — que é o padrão da própria extensão — compra e vende no mercado e compra na loja sozinha, sem confirmação. O CRX empacotado é o público da Chrome Web Store, fixado por hash (SHA-256 29ec27fd468553ddef53497f4829e638bc9ac9c841cad393003c0b3e968dd5b2). Você pode desligá-la a qualquer momento na aba EXTENSÕES; desligada, ela não carrega em nenhuma sessão. Atenção: ela usa o seu dinheiro no jogo para comprar sozinha. A extensão não promete "auto-retorno ao Centro Pokémon": isso não existe na versão 1.5.10.
 
@@ -120,7 +122,7 @@ Radar RMT e Farm Twitch & Kick começam desativados em perfis novos.
 
 ### 🧩 Extensões
 
-A aba Extensões substitui os antigos Plugins C1–C4. O /hunt vem embutido e pronto para usar, e você pode adicionar suas próprias extensões por pasta, arquivo .crx ou pela Chrome Web Store. Extensões de terceiros rodam isoladas, sem acesso às sessões, cookies ou contas do jogo — exceto o Rotom Sniper (v1.5.10), incluído no Hub e ligado por padrão: ele precisa operar dentro da sessão do jogo para funcionar e pode comprar e vender no mercado e comprar na loja sozinho quando o sniper automático está ligado (o padrão da própria extensão é ligado). Ele pode ser desligado na aba EXTENSÕES, mas não removido.
+A aba Extensões substitui os antigos Plugins C1–C4. O /hunt vem embutido e pronto para usar, e você pode adicionar suas próprias extensões por pasta, arquivo .crx ou pela Chrome Web Store. Extensões de terceiros rodam isoladas, sem acesso às sessões, cookies ou contas do jogo — exceto o Rotom Sniper (v1.5.10), incluído no Hub e ligado por padrão: ele precisa operar dentro da sessão do jogo para funcionar e pode comprar e vender no mercado e comprar na loja sozinho quando o sniper automático está ligado (o padrão da própria extensão é ligado). Ele pode ser desligado na aba EXTENSÕES, mas não removido. O painel dele (Cockpit) — onde se criam as regras de snipe, os tetos de preço e a reposição — abre pelo botão "Abrir painel do Rotom Sniper" no cartão da aba EXTENSÕES; o painel edita as regras da conta C1 (cada conta tem as próprias regras).
 
 ### 🖥️ Grade 2x2 — ver as 4 juntas
 
@@ -136,23 +138,23 @@ O painel de atualização agora aparece na frente do jogo, com progresso real, v
 
 ## 📥 Instalação — Windows 10/11 x64
 
-1. [Baixe o ZIP da versão 1.2.38](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/PokeIdle_Hub_Community_1.2.38.zip) — já é a versão atual.
-2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/SHA256_1.2.38.txt).
+1. [Baixe o ZIP da versão 1.2.39](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/PokeIdle_Hub_Community_1.2.39.zip) — já é a versão atual.
+2. Confira o [SHA-256 oficial](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/SHA256_1.2.39.txt).
 3. Clique com o botão direito no ZIP e escolha **Extrair Tudo**. Mantenha os arquivos juntos em uma pasta permanente.
 4. Abra **PokeIdle Hub Community.exe**. O Electron está incluído.
 5. Entre nas suas próprias contas em C1–C4, respeitando as regras do jogo.
 
-O ZIP já é a versão atual (1.2.38). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
+O ZIP já é a versão atual (1.2.39). Quem já tem o Hub instalado atualiza pelo próprio Hub, sem baixar o ZIP de novo.
 
 ## Atualização e restauração da versão anterior
 
-Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.38 será ativada na próxima abertura normal do aplicativo.
+Em versões compatíveis, abra **Verificar atualizações**, confirme o download assinado e continue utilizando o Hub. A 1.2.39 será ativada na próxima abertura normal do aplicativo.
 
 O atualizador verifica a assinatura Ed25519 e os hashes do pacote e dos arquivos. O perfil e as sessões C1–C4 ficam em `%APPDATA%\PokeIdleHubCommunity`.
 
 Para voltar, use **Verificar atualizações → Restaurar versão anterior** e abra o Hub normalmente quando for conveniente.
 
-[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/manifest-1.2.38.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/SHA256_1.2.38.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/ROLLBACK_1.2.38.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.38/NOTAS_1.2.38.md)
+[📋 Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/manifest-1.2.39.json) · [🔐 SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/SHA256_1.2.39.txt) · [↩️ Guia de rollback](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/ROLLBACK_1.2.39.md) · [📖 Notas completas](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.39/NOTAS_1.2.39.md)
 
 ## 🔒 Segurança e transparência
 
@@ -174,7 +176,7 @@ Para voltar, use **Verificar atualizações → Restaurar versão anterior** e a
 
 **Preciso instalar o Electron?** Ele já acompanha o ZIP. Se a primeira abertura falhar, confira a arquitetura do Windows, o SHA-256 e a extração de todos os arquivos. Veja o [guia de instalação e contas](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/guias/multi-account/).
 
-**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.38 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, ao ativar o auto-resgate, o clique automático já vem ligado e clica em 2 passos — recompensa, depois confirmar — na loja oficial (dá para desligar o clique depois, se preferir só o aviso). As recompensas lidas no painel do jogo agora aparecem no seletor, e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem. A confirmação só vale após a ativação observada no jogo. O saldo agora é lido direto das APIs da Twitch e da Kick e aparece na Central por canal. O catálogo oficial depende de autorização do criador. Na 1.2.36, a falha da API vai para o histórico com o motivo exato e o "Já resgatei" sem pendente permite registrar um resgate manual antigo; o Hub lê as recompensas direto das APIs oficiais da Twitch e da Kick, com a sua própria sessão, sem precisar abrir o painel no jogo — o painel continua como segunda fonte —, o saldo da Kick é lido dentro da própria live, o baú da Twitch é pego sozinho, e o "Conferir Live" abre a página oficial do canal com chat sem recarregar a live de fundo. Na 1.2.38, se a API resgatar e a confirmação no Hub falhar, o Hub tenta só a confirmação no próximo ciclo, sem novo POST; na Kick, o resgate tenta o nome do canal primeiro e o id numérico só no 404 — e a caixa e o histórico mostram as URLs tentadas.
+**O Hub resgata recompensas da Twitch ou da Kick sozinho?** Na 1.2.39 o auto-resgate é duplo e assistido: dois painéis separados, um da Twitch e um da Kick, 1 bônus por plataforma, sempre no automático. Cada painel tem seu canal, sua recompensa preferida, sua reserva e seu limite diário; o Hub prepara o resgate quando a recompensa preferida fica pronta (o boost anterior expirou ou o saldo cobre custo + reserva) e, ao ativar o auto-resgate, o clique automático já vem ligado e clica em 2 passos — recompensa, depois confirmar — na loja oficial (dá para desligar o clique depois, se preferir só o aviso). As recompensas lidas no painel do jogo agora aparecem no seletor, e o +15% usa o custo padrão de 300 pontos na Twitch e 200 pontos na Kick. As lives iniciam sozinhas em segundo plano com canal selecionado, ficam rodando minimizadas e retomam sozinhas se pausarem. A confirmação só vale após a ativação observada no jogo. O saldo agora é lido direto das APIs da Twitch e da Kick e aparece na Central por canal. O catálogo oficial depende de autorização do criador. Na 1.2.36, a falha da API vai para o histórico com o motivo exato e o "Já resgatei" sem pendente permite registrar um resgate manual antigo; o Hub lê as recompensas direto das APIs oficiais da Twitch e da Kick, com a sua própria sessão, sem precisar abrir o painel no jogo — o painel continua como segunda fonte —, o saldo da Kick é lido dentro da própria live, o baú da Twitch é pego sozinho, e o "Conferir Live" abre a página oficial do canal com chat sem recarregar a live de fundo. Na 1.2.39, se a API resgatar e a confirmação no Hub falhar, o Hub tenta só a confirmação no próximo ciclo, sem novo POST; na Kick, o resgate tenta o nome do canal primeiro e o id numérico só no 404 — e a caixa e o histórico mostram as URLs tentadas.
 
 ## Suporte e comunidade
 

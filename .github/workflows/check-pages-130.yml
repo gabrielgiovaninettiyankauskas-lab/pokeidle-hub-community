@@ -1,0 +1,24 @@
+name: Conferir site e links da prévia
+on:
+  push:
+    branches: [previa-1.3.0-visual]
+    paths: ['site.css','**/index.html','index.html','scripts/check-pages.cjs','.github/workflows/check-pages-130.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - run: node scripts/check-pages.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paginas
+          path: test-pages/*.png
+          if-no-files-found: ignore
+          retention-days: 3

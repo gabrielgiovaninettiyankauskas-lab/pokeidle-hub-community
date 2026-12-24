@@ -1,3 +1,5 @@
+> **Esta branch contém a prévia 1.2.41 com estatísticas opcionais.** [Veja como instalar e testar](updates/preview/1.2.41/README.md). Os links abaixo continuam apontando para a versão estável 1.2.40.
+
 # PokeIdle Hub Community
 
 PokeIdle: gerencie até quatro contas em uma janela com o PokeIdle Hub Community para Windows 10 e 11 de 64 bits. Acompanhe XP/h e Gold/h por sessão, compare hunts e organize compras, vendas e patrimônio na Central Financeira.

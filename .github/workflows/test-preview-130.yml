@@ -1,0 +1,33 @@
+name: Testar a interface 1.3.0 no Windows
+on:
+  push:
+    branches: [previa-1.3.0-visual]
+    paths: ['updates/preview/1.3.0/Hub_1.3.0_Preview_Update.zip','scripts/preview-checks/**','.github/workflows/test-preview-130.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Preparar um perfil de teste sem contas
+        shell: pwsh
+        run: |
+          curl.exe -fsSL --retry 3 -o base.zip https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip
+          if ((Get-FileHash base.zip -Algorithm SHA256).Hash -ne 'd6a4271b37a592b6581d3a77f671d6fd2b6bae0505cd1490ff5013507cfe5e98') {throw 'Base incorreta'}
+          Expand-Archive -Path base.zip -DestinationPath testhub
+          Expand-Archive -Path updates/preview/1.3.0/Hub_1.3.0_Preview_Update.zip -DestinationPath testhub -Force
+          npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - name: Testar o layout e a inicialização
+        run: node scripts/preview-checks/windows.cjs
+      - name: Guardar telas com amostras simuladas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: telas-da-previa
+          path: test-screens/*.png
+          if-no-files-found: ignore
+          retention-days: 3

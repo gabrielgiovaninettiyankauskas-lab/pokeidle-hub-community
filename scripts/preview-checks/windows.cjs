@@ -29,7 +29,7 @@ async function renderer(){
    console.log(id,a);assert.equal(a.sidebar,left);assert.equal(a.x,left);assert.equal(a.top,78);assert.equal(a.header,78);
    assert.ok(a.overflow<=1&&a.sideScroll<=1);
   };
-  await snap('principal');await check(260);
+  await p.evaluate(()=>document.getElementById('farmRange').dispatchEvent(new Event('change')));await snap('principal');await check(260);
   for(const [width,height] of [[900,650],[1366,768],[1920,1080],[2560,1440]]){
    await p.setViewportSize({width,height});await check(260);
    if(width===900)await snap('menor');
@@ -68,11 +68,20 @@ async function startup(){
   const win=await app.firstWindow({timeout:20000});win.setDefaultTimeout(8000);
   await win.waitForSelector('#accounts .account');
   assert.equal(await win.locator('#accounts .account').count(),4);
+  win.on('pageerror',e=>console.log('renderer error',e.message));
+  const report=async name=>console.log(name,await win.evaluate(()=>({size:[innerWidth,innerHeight],visibility:document.visibilityState,panel:!document.querySelector('#decisionPanel').hidden,classes:document.body.className,chartWidth:document.querySelector('#overview').clientWidth})));
+  await win.waitForSelector('#accounts .dot.open');
   await win.click('#compareSlots');await win.waitForSelector('#overview');
-  await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].minimize());
-  await win.waitForTimeout(500);
-  await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].restore());
-  await win.waitForSelector('#overview');
+  await report('comparison opened');
+  await win.waitForTimeout(900);await report('before minimizing');
+  await app.evaluate(({BrowserWindow})=>{const w=BrowserWindow.getAllWindows().find(w=>w.webContents.getURL().startsWith('file:'));w.minimize()});
+  await win.waitForTimeout(650);
+  console.log('minimized',await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().map(w=>w.isMinimized())));
+  await app.evaluate(({BrowserWindow})=>{const w=BrowserWindow.getAllWindows().find(w=>w.webContents.getURL().startsWith('file:'));w.restore();w.show();w.focus()});
+  await win.waitForTimeout(700);await report('after restore');
+  await win.waitForSelector('#overview');await win.click('#sidebarToggle');await win.waitForSelector('body.sidebar-rail');
+  await win.click('#sidebarToggle');await win.click('#navAccounts');await win.click('#gridToggle');await win.waitForSelector('body.grid-on');
+  await win.click('#compareSlots');await win.waitForSelector('#overview');
   console.log('Windows startup, four slots, compare, minimize and restore OK');
  }finally{await app.close()}
 }

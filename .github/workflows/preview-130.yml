@@ -1,0 +1,33 @@
+name: Publicar prévia visual 1.3.0
+on:
+  push:
+    branches: [previa-1.3.0-visual]
+    paths: ['updates/preview/1.3.0/manifest-preview.json']
+permissions:
+  contents: write
+concurrency: release-visual-130
+jobs:
+  preview:
+    if: github.repository == 'gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community' && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir a base e montar a prévia
+        run: |
+          set -euo pipefail
+          curl --proto '=https' -fLsS --retry 3 -o base.zip https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip
+          echo "d6a4271b37a592b6581d3a77f671d6fd2b6bae0505cd1490ff5013507cfe5e98  base.zip" | sha256sum -c -
+          python3 scripts/assemble-preview-130.py base.zip
+      - name: Publicar apenas a prévia sem alterar o canal estável
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v1.3.0-preview --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "PokeIdle Hub Community 1.3.0 · Prévia visual" \
+            --notes-file updates/preview/1.3.0/NOTAS.md \
+            PokeIdle_Hub_Community_1.3.0_Previa.zip \
+            updates/preview/1.3.0/SHA256.txt

@@ -1,0 +1,17 @@
+PokeIdle Hub Community 1.3.1
+Windows 10 e 11 x64
+
+Extraia o ZIP completo em uma pasta nova. Feche a versão anterior normalmente quando puder interromper a sessão. Abra PokeIdle Hub Community.exe na nova pasta. As versões compartilham o perfil local. Se quiser preservar o estado exato, copie %APPDATA%\PokeIdleHubCommunity antes do teste, com o Hub fechado.
+
+Use Comparar contas para abrir o gráfico na Central de decisões. Escolha a métrica e o período. Os dados do gráfico ficam no computador. O gráfico usa amostras da sessão, respeita as lacunas de leitura e indica médias com linhas tracejadas.
+
+Para voltar ao visual anterior, abra Configurações e marque Visual clássico. A troca não exige reiniciar o jogo. Para retornar à versão anterior, feche o Hub e abra a cópia 1.3.0 em uma pasta separada. Não altere a pasta hub-updates nem exclua seu perfil.
+
+O envio das estatísticas do aplicativo é opcional. Sua escolha anterior é preservada. Em uma instalação nova, o envio só começa quando você escolhe Permitir envio. Com Agora não ou Esc, ele fica desligado. Para consultar ou mudar a preferência e solicitar a exclusão do histórico, pressione Ctrl+Shift+F9 ou abra Sobre e Estatísticas de uso. A escolha não interfere no farm.
+
+Se você autorizar, o Hub enviará um código aleatório do perfil local e a versão ao serviço de estatísticas do projeto a cada dois minutos enquanto estiver aberto, inclusive minimizado. A infraestrutura processa o IP para a conexão. O banco de estatísticas não salva IP, senhas, cookies, contas ou dados do jogo. Ele guarda uma referência protegida do código, a última versão e horário diário, além do dia de primeira participação. O histórico diário fora dos últimos 90 dias é limpo no próximo envio ou consulta. O painel privado só recebe totais. A opção Desativar interrompe os próximos envios. Para solicitar a exclusão também, use Desativar e apagar dados com a internet conectada.
+
+O atualizador verifica a assinatura e a integridade do pacote. Use Verificar atualizações e confirme o download quando houver uma versão mais recente. Confira as regras do Rotom Sniper em Extensões antes de jogar. A extensão é ativada por padrão e pode comprar e vender itens no jogo quando o modo automático está ativo.
+
+English
+Extract the ZIP to a new writable folder. Close the old Hub normally and run PokeIdle Hub Community.exe. Both versions share your existing profile. Use Comparar contas to view four-session trends and Configurações > Visual clássico to restore the previous layout. Optional usage reporting is off by default for new profiles and respects existing preferences. If enabled it sends a random profile ID and version every two minutes while open. Press Ctrl+Shift+F9 to opt out or request deletion. Close the Hub and open your former copy to roll back. Review Rotom Sniper before playing. It is enabled by default and can trade in-game items when automatic mode is on.

@@ -1,47 +1,54 @@
 # PokeIdle Hub Community
 
-A free Windows 10 and 11 companion for up to four PokeIdle accounts. Track XP and gold per hour for each session, compare hunts and match sales with their purchase costs to see the return.
+Compare up to four accounts, track farming sessions and manage purchases and sales in one window. The Hub is free and portable.
 
-**[Download 1.1.3 for 64-bit Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip)** · [Release notes](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [English website](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/) · [Português brasileiro](README.md)
+**[Download 1.3.0 preview for Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.0-preview/PokeIdle_Hub_Community_1.3.0_Previa.zip)** · [SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.0-preview/SHA256.txt) · [Download stable 1.2.40](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.2.40/PokeIdle_Hub_Community_1.2.40.zip)
 
-[![The game and per-account farm monitor](imagens/farm.webp)](screenshots/hub-em-uso.png)
+[Release notes](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.3.0-preview) · [Website and guides](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/) · [Português](README.md)
 
-## Features
+![1.3.0 decision dashboard with simulated data](imagens/painel-1-3-0.png)
 
-- **Multi-account and farm monitoring:** four independent sessions, XP/h, Gold/h and farming statistics.
-- **Built-in Brião calculator:** six-IV quotes, two-sheet comparisons, catalog-based level and evolution simulations, market curves, comparable sales and confidence.
-- **Radar RMT and Opportunities:** market references and trends. Coins and Gems remain separate; incomplete listings stay in review and partial estimates stay out of ROI.
-- **Financial dashboard and sales:** linked purchase costs, recorded sales, deductions, quantities, holding time and ROI. No automatic market transactions.
-- **Native /hunt:** official map forecasts, per-account measurements and single-encounter PvE estimates, shown separately. Coverage depends on map regions read.
-- **Night report:** observed farming rates, sample coverage and missing data.
-- **Optional Twitch & Kick:** official pages and chat, reward tracking and recorded bonus activation confirmation. Windows users can paste visible amounts or cropped images for local recognition and confirm before saving. Channel switching uses official status where available and was tested with simulated responses.
+*1.3.0 decision dashboard with simulated data*
 
-## Install and update
+## What's new in the 1.3.0 preview
 
-[Download the portable ZIP](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip), verify the [SHA-256 checksum](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/SHA256_1.1.3.txt), extract it and run **PokeIdle Hub Community.exe**. Electron is included.
+- **Comparar contas** opens a chart for C1–C4 in the decision dashboard. Compare Pokémon XP, trainer XP, gold, profit or kills per hour over 5 minutes to 24 hours, depending on session data.
+- **Farm ao vivo** shows recent results per account in the sidebar. The finance panel has a new layout. The 2×2 grid and collapsible sidebar are still available.
+- **Configurações → Visual clássico** switches back immediately. The Hub remembers your preference locally. The comparison panel now opens correctly after you minimize and restore the window.
+- **Optional usage reporting** is off for new profiles and keeps your 1.2.41 choice. If enabled, a random profile ID and the app version are sent every two minutes while the Hub is open, including when minimized. Farm data stays local. Use **Ctrl+Shift+F9** to review, disable or request deletion.
 
-In a compatible version, select **Check for updates**, approve the signed download and continue farming. The update applies on the next normal launch. To roll back, select **Restore previous version** and reopen when convenient. Keep your local profile and sessions.
+## Windows 10 or 11, 64-bit
 
-## Limits and security
+1. Download the full ZIP, check its SHA-256 and use **Extract All** in a new folder. Keep the old copy.
+2. Close the previous Hub when you can end your session. Both copies share the same profile. To preserve your current state, back up `%APPDATA%\PokeIdleHubCommunity` while the Hub is closed.
+3. Run **PokeIdle Hub Community.exe** from the new folder. Check **Extensões** before playing. Rotom Sniper is enabled by default and can buy and sell in-game items automatically when automation is active. Disable the extension if you prefer.
+4. Select **Farm ao vivo → Comparar contas**. To return to 1.2.40, close the preview and launch the stable copy.
 
-Radar and stream tools are opt-in in new profiles. Creator catalogs require creator authorization. **Automatic viewer balance lookup, reward redemption and bonus renewal are unavailable in 1.1.3.** Channel switching still needs live validation.
+This preview requires a manual download. The signed updater remains on [stable 1.2.40](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.2.40). The portable executable has no project Authenticode signature. Keep Windows protections enabled.
 
-The updater uses Ed25519 signatures and file hashes; the portable executable has no separate Authenticode signature. The ZIP and updater bundle were checked in an isolated environment. Long-running authenticated sessions and GPU/network measurements under real load remain pending.
+[Windows tests](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/actions/runs/51621978565) covered startup, grid, sidebar, comparison and window restoration using an isolated profile and simulated data. Layouts were tested from 900 × 650 to 2560 × 1440. Extended use with signed-in accounts still needs validation.
 
-[Release notes](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.1.3) · [Signed manifest](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/manifest-1.1.3.json) · [Rollback guide](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/ROLLBACK_1.1.3.md) · [Report issues](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues) · [Support the project](https://livepix.gg/gabrielgiovaninetti)
+## Tools
 
-The calculator includes MIT-licensed components from [Brião Tools](https://github.com/briaoAle/tools). The chat window includes MIT-licensed components from [Idleterino](https://github.com/ViinniSantoos/idleterino/tree/d1f641a33493dc96c699b18a56302ea421951470). This is a free, independent community project, not affiliated with PokeIdle, Twitch or Kick.
+| Tool | What it does |
+| --- | --- |
+| Accounts | Switch among four independent sessions or use the 2×2 grid. |
+| Farm and hunts | Compare rates, track night sessions and simulate PvE encounters. |
+| Brião price calculator and RMT radar | Review estimated prices and market trends. |
+| Finance and sales | Track inventory, purchases, fees, profit and ROI. |
+| Twitch and Kick | Manage channels, reward preferences, reserves and daily limits. |
+| Extensions | Manage /hunt and Rotom Sniper. |
 
-## Frequently asked questions
+[Farm monitor](screenshots/hub-em-uso.png) · [Finances](screenshots/patrimonio.png) · [Purchase history](screenshots/compras-rmt.png)
 
-**Do I need four accounts?** Start with C1 and open more sessions as needed. Each session has its own login. Read the [account setup guide](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/multi-account/).
+---
 
-**Why do two hunts show different rates?** Compare similar sampling windows and account for active bonuses, equipment and costs. The [hunt guide](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/farm-hunts/) includes a worked example and explains missing samples.
+## Guides and support
 
-**How do I check the profit on a sale?** Match the purchase to the sale, then verify quantities, deductions and currency. See the [pricing and portfolio guide](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/price-calculator-market/).
+Use [one to four accounts](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/multi-account/), [compare hunts](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/farm-hunts/) and [estimate profit](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/en/guides/price-calculator-market/). Check automatic clicks, daily limits and reserves before enabling reward redemption on either streaming service. In-game confirmation determines whether a boost is active.
 
-**Can I keep playing after downloading an update?** Yes. The signed update applies at the next normal launch. Electron is included with the portable app.
+[All releases](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases) · [Release history in Portuguese](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/blob/23981852400c37ec0ef43cbbc799298d9903ae3e/README.md) · [Report a bug](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues) · [Voluntary support](https://livepix.gg/gabrielgiovaninetti)
 
-## Community and support
+Remove personal details before reporting an issue. Never share passwords, cookies or your profile. Respect the rules of the game and each platform.
 
-[Report a problem](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/issues) with the Hub version and the steps you took. Remove identifying details from screenshots and keep account profiles private. Follow the [security policy](SECURITY.md) for sensitive reports.
+Thanks to [Brião Tools](https://github.com/briaoAle/tools) and [Idleterino](https://github.com/ViinniSantoos/idleterino/tree/d1f641a33493dc96c699b18a56302ea421951470) for their MIT-licensed components. This is an independent community project with no official affiliation with PokeIdle, Twitch or Kick.

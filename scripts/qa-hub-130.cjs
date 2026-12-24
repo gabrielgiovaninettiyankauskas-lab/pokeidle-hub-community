@@ -58,7 +58,7 @@ async function main(){
   await waitFor(()=>!s.read().trial,'confirm stable');
   // Before publication, serve only the two signed files from disk. Leave
   // comparison, signature verification, installer and backend logic intact.
-  await app.evaluate(({dialog},cfg=>{
+  await app.evaluate(({dialog},cfg)=>{
    const req=process.getBuiltinModule ? process.getBuiltinModule('module').createRequire(process.resourcesPath+'\\app\\main.js') : process.mainModule.require.bind(process.mainModule);
    const fs=req('node:fs'),path=req('node:path');
    globalThis.qaDialogs=[];

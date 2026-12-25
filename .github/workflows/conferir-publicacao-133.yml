@@ -1,0 +1,41 @@
+name: Conferir publicação 1.3.3 nos endereços oficiais
+on:
+  push:
+    branches: [release-1.3.3]
+    paths: ['.github/workflows/conferir-publicacao-133.yml']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    env:
+      QA_LIVE: 'yes'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Baixar instalador e versão assinada anterior
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          curl.exe -fsSL --retry 3 -o base.zip https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip
+          if ((Get-FileHash base.zip -Algorithm SHA256).Hash -ne 'd6a4271b37a592b6581d3a77f671d6fd2b6bae0505cd1490ff5013507cfe5e98') {throw 'Base incorreta'}
+          curl.exe -fsSL --retry 3 -o old.json https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/hub-update-1.3.2.json
+          if ((Get-FileHash old.json -Algorithm SHA256).Hash -ne '5693bb2d7509cf5e92371838639427cbcbbae1148894ae6585911fd7f4552d1a') {throw 'Pacote anterior incorreto'}
+          Expand-Archive -Path base.zip -DestinationPath trial
+          npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - name: Aguardar publicação nas duas fontes usadas pelo app
+        shell: pwsh
+        run: |
+          $expected = '5bc59a74c183ea61a80f54dc17b8e8b26bf1d0e3cac87e4f446f22e059790a69'
+          for ($i=0; $i -lt 32; $i++) {
+            $stamp=[DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
+            curl.exe -fsSL --max-time 12 -o painel.json "https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/updates/channel.json?t=$stamp"
+            curl.exe -fsSL --max-time 12 -o instalador.json "https://raw.githubusercontent.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/main/updates/channel.json"
+            if ((Test-Path painel.json) -and (Test-Path instalador.json) -and ((Get-FileHash painel.json).Hash -eq $expected) -and ((Get-FileHash instalador.json).Hash -eq $expected)) {break}
+            if ($i -eq 31) {throw "Publicação incompleta"}
+            Start-Sleep -Seconds 10
+          }
+      - name: Conferir detecção, download pelo Hub e restauração pelo instalador
+        run: node scripts/qa-hub-133.cjs

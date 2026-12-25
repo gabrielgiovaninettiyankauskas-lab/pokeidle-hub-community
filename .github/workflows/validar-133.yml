@@ -1,0 +1,34 @@
+name: Validar janelas locais e atualização 1.3.3
+on:
+  push:
+    branches: [release-1.3.3]
+    paths: ['scripts/qa-hub-133.cjs','scripts/layout-133.cjs','scripts/hub133/**','.github/workflows/validar-133.yml','releases/1.3.3/manifest-1.3.3.json','releases/1.3.3/hub-update-1.3.3.json']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Executar testes sem conexão com o jogo
+        run: |
+          node -e "const fs=require('node:fs'),path=require('node:path');for(const f of require('./releases/1.3.3/hub-update-1.3.3.json').files){const p=path.resolve('scripts/hub133/app',f.name);if(!p.startsWith(path.resolve('scripts/hub133/app')+path.sep))throw Error();fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,Buffer.from(f.data,'base64'))}"
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          node --test scripts/hub133/test.cjs
+      - name: Baixar instalador e versão assinada anterior
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          curl.exe -fsSL --retry 3 -o base.zip https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.1.3/PokeIdle_Hub_Community_1.1.3.zip
+          if ((Get-FileHash base.zip -Algorithm SHA256).Hash -ne 'd6a4271b37a592b6581d3a77f671d6fd2b6bae0505cd1490ff5013507cfe5e98') {throw 'Base incorreta'}
+          curl.exe -fsSL --retry 3 -o old.json https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/hub-update-1.3.2.json
+          if ((Get-FileHash old.json -Algorithm SHA256).Hash -ne '5693bb2d7509cf5e92371838639427cbcbbae1148894ae6585911fd7f4552d1a') {throw 'Pacote anterior incorreto'}
+          Expand-Archive -Path base.zip -DestinationPath trial
+          npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - name: Testar painel, instalação e restauração
+        run: node scripts/qa-hub-133.cjs
+      - name: Conferir as telas com dados simulados
+        run: node scripts/layout-133.cjs

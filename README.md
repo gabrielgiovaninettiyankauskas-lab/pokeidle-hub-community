@@ -2,19 +2,19 @@
 
 Compare o farm de até quatro contas, acompanhe suas hunts e organize compras e vendas em uma janela. O Hub é gratuito e portátil.
 
-**Já usa a 1.3.1?** Abra **Verificar atualizações**, aguarde a versão **1.3.2** e clique em **Baixar e preparar agora**. Confirme **Baixar atualização** na janela do instalador. Você pode continuar jogando e abrir o Hub de novo quando terminar. A versão muda na próxima abertura normal.
+**Já usa a 1.3.2?** Abra **Verificar atualizações**, aguarde a versão **1.3.3** e clique em **Baixar e preparar agora**. Confirme **Baixar atualização** na janela do instalador. Você pode continuar jogando e abrir o Hub de novo quando terminar. A versão muda na próxima abertura normal.
 
-**Primeira instalação** · [Baixar ZIP para Windows 10/11 x64](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/PokeIdle_Hub_Community_1.3.2.zip) · [SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/SHA256_1.3.2.txt) · [Como voltar à versão anterior](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/ROLLBACK_1.3.2.md)
+**Primeira instalação** · [Baixar ZIP para Windows 10/11 x64](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/PokeIdle_Hub_Community_1.3.3.zip) · [SHA-256](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/SHA256_1.3.3.txt) · [Como voltar à versão anterior](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/ROLLBACK_1.3.3.md)
 
-[Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.3.2) · [Site e guias](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English](README.en.md) · [Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/manifest-1.3.2.json)
+[Notas da versão](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/tag/v1.3.3) · [Site e guias](https://gabrielgiovaninettiyankauskas-lab.github.io/pokeidle-hub-community/) · [English](README.en.md) · [Manifesto assinado](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/manifest-1.3.3.json)
 
 ![Central de decisões da 1.3.0 com dados simulados](imagens/painel-1-3-0.png)
 
-## O que mudou na 1.3.2
+## O que mudou na 1.3.3
 
-- **Abertura sem janela.** O Hub abre direto. Se você já recusou as estatísticas, a contagem segue desativada.
-- **Contagem online.** Em Configurações, escolha se deseja participar. A contagem básica usa um sinal vazio. O histórico e a versão exigem autorização separada.
-- **Rotom Sniper.** Se as preferências estiverem corrompidas, o Hub preserva o arquivo e não ativa o Rotom. A ativação exige que a preferência seja salva com sucesso.
+- **Janela principal.** O Hub confere a janela e a página de origem antes de executar comandos da interface.
+- **Barra das lives.** A barra mostra a contagem regressiva e só pode enviar o comando de fechar a visualização.
+- **Páginas locais.** As telas do Hub restringem conteúdo incorporado e redirecionamentos. O jogo e os players continuam em suas próprias janelas internas.
 
 Por padrão, o Hub envia um sinal vazio a cada 2 minutos enquanto está aberto, mesmo minimizado, para estimar as sessões online. Quem recusou continua fora. Desative em Configurações ou use Ctrl+Shift+F9.
 
@@ -25,11 +25,11 @@ O contador básico soma sinais dos últimos 2 minutos. Ele não recebe código d
 1. Baixe o ZIP completo e confira o SHA-256. Escolha **Extrair Tudo** e use uma pasta nova. Guarde a versão anterior.
 2. Feche o Hub antigo quando puder encerrar a sessão. As cópias compartilham o perfil local. Para preservar o estado atual, faça uma cópia de `%APPDATA%\PokeIdleHubCommunity` com o aplicativo fechado.
 3. Abra **PokeIdle Hub Community.exe** na nova pasta. Confira **Extensões** antes de jogar. A extensão Rotom Sniper vem ligada por padrão e pode fazer compras e vendas no jogo com o modo automático ativo. Desative-a se preferir.
-4. Use **Farm ao vivo → Comparar contas**. Veja o [guia de restauração](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/ROLLBACK_1.3.2.md) para voltar à versão anterior.
+4. Use **Farm ao vivo → Comparar contas**. Veja o [guia de restauração](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/ROLLBACK_1.3.3.md) para voltar à versão anterior.
 
 O executável portátil não tem assinatura Authenticode própria. Mantenha as proteções do Windows ativadas.
 
-[Testes no Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/actions/runs/51774778616) com perfil isolado e dados simulados cobriram a inicialização, a grade, a barra lateral, a comparação e a restauração da janela. O layout foi testado de 900 × 650 a 2560 × 1440. O uso prolongado com contas reais ainda precisa ser validado.
+[Testes no Windows](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/actions/runs/51802703231) com perfil isolado e dados simulados cobriram a inicialização, a grade, a barra lateral, a comparação, a barra das lives e a volta à 1.3.2. O layout foi testado de 900 × 650 a 2560 × 1440. O uso prolongado com contas reais ainda precisa ser validado.
 
 ## O que você pode fazer no Hub
 
@@ -77,7 +77,7 @@ Selecione uma captura para abrir a imagem original e ler os detalhes.
 
 **E as recompensas?** Twitch e Kick têm configurações separadas. Ao ativar o auto-resgate, confira o clique automático, a recompensa, a reserva e o limite diário de cada canal. O resultado depende do serviço e da confirmação no jogo.
 
-**Onde encontro as versões anteriores?** Veja o [histórico até a 1.2.40](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/blob/23981852400c37ec0ef43cbbc799298d9903ae3e/README.md), o [guia de restauração do canal estável](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.2/ROLLBACK_1.3.2.md) e [todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases).
+**Onde encontro as versões anteriores?** Veja o [histórico até a 1.2.40](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/blob/23981852400c37ec0ef43cbbc799298d9903ae3e/README.md), o [guia de restauração do canal estável](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases/download/v1.3.3/ROLLBACK_1.3.3.md) e [todas as versões](https://github.com/gabrielgiovaninettiyankauskas-lab/pokeidle-hub-community/releases).
 
 ## Suporte e comunidade
 

@@ -1,0 +1,21 @@
+PokeIdle Hub Community 1.3.3
+Windows 10 e 11 x64
+
+Extraia o ZIP completo em uma pasta nova. Feche a versão anterior normalmente quando puder interromper a sessão. Abra PokeIdle Hub Community.exe na nova pasta. As versões compartilham o perfil local. Se quiser preservar o estado exato, copie %APPDATA%\PokeIdleHubCommunity antes do teste, com o Hub fechado.
+
+Use Comparar contas para abrir o gráfico na Central de decisões. Escolha a métrica e o período. Os dados do gráfico ficam no computador. O gráfico usa amostras da sessão, respeita as lacunas de leitura e indica médias com linhas tracejadas.
+
+Para voltar ao visual anterior, abra Configurações e marque Visual clássico. A troca não exige reiniciar o jogo. Para retornar à versão anterior, feche o Hub e abra a cópia 1.3.2 em uma pasta separada. Não altere a pasta hub-updates nem exclua seu perfil.
+
+Por padrão, o Hub envia um sinal vazio a cada 2 minutos enquanto está aberto, mesmo minimizado, para estimar as sessões online. Quem recusou continua fora. Desative em Configurações ou use Ctrl+Shift+F9.
+
+O contador básico soma sinais dos últimos 2 minutos. Ele não recebe código do aparelho nem versão. Uma sessão pode ter até quatro contas. Atrasos e reinícios podem afetar a estimativa. Quem autorizou o histórico continua enviando, no lugar do sinal vazio, um código aleatório e a versão. O serviço guarda registros diários por até 90 dias. A conexão processa o IP, mas o banco de estatísticas não registra IPs, senhas, cookies ou dados do jogo. Em Configurações, desmarque o histórico para usar só a contagem, desligue a participação ou selecione “Desativar e apagar histórico” e confirme com a internet conectada.
+
+O atualizador verifica a assinatura e a integridade do pacote. Use Verificar atualizações e confirme o download quando houver uma versão mais recente. Confira as regras do Rotom Sniper em Extensões antes de jogar. A extensão é ativada por padrão e pode comprar e vender itens no jogo quando o modo automático está ativo.
+
+English
+Extract the full ZIP into a new folder. Close the previous version and open PokeIdle Hub Community.exe. Review Rotom Sniper in Extensões before playing. This bundled extension defaults to on and can trade automatically in the game. Keep Windows protections enabled.
+
+By default the Hub sends an empty signal every 2 minutes while open, even when minimized, to estimate online sessions. Earlier opt-outs stay off. Disable in Configurações or press Ctrl+Shift+F9.
+
+The basic counter adds signals over the last 2 minutes without a device ID or app version. Each session can run up to four accounts. Delays and restarts can affect estimates. If you approved history, a random profile ID and the version are still sent instead of the empty signal. Daily records last up to 90 days. The connection processes your IP, but the statistics database does not store IP addresses, passwords, cookies or game data. In Configurações, uncheck history for count-only mode, opt out completely, or select “Desativar e apagar histórico” and confirm while online.
